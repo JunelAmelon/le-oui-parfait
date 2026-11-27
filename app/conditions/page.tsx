@@ -92,7 +92,7 @@ export default function Conditions() {
                   ['RCS / SIREN', 'RCS Paris - SIREN 102 662 236'],
                   ['Siège social', '25 rue de Ponthieu, 75008 Paris'],
                   ['Showroom clientèle', '19 rue Albert-Rémy, 91130 Ris-Orangis'],
-                  ['Contact', 'contact@leouiparfait.fr - +33 (0)6 87 21 71 18'],
+                  ['Contact', 'contact@leouiparfait.com - +33 (0)6 87 21 71 18'],
                   ['Version', '5 août 2026'],
                 ]}
               />
@@ -156,7 +156,7 @@ export default function Conditions() {
                     ['TVA intracommunautaire', 'FR80 102 662 236'],
                     ['Siège social', '25 rue de Ponthieu, 75008 Paris'],
                     ['Showroom', '19 rue Albert-Rémy, 91130 Ris-Orangis'],
-                    ['Courriel', 'contact@leouiparfait.fr'],
+                    ['Courriel', 'contact@leouiparfait.com'],
                     ['Téléphone', '+33 (0)6 87 21 71 18'],
                     ['Site principal', 'https://leouiparfait.com/'],
                   ]}
@@ -475,7 +475,7 @@ export default function Conditions() {
                     Le droit légal de rétractation de quatorze jours s'applique uniquement lorsque le contrat est conclu à distance, à la suite d'un démarchage téléphonique ou hors établissement, et qu'aucune exception légale ne s'applique. Il ne s'applique pas, en principe, à un contrat conclu lors d'un rendez-vous physique dans le showroom ou les locaux professionnels de Le Oui Parfait.
                   </p>
                   <p className="mt-2">
-                    Lorsqu'il bénéficie de ce droit, le Client peut utiliser le formulaire figurant en annexe 2 ou adresser toute déclaration non ambiguë à contact@leouiparfait.fr ou au siège social avant l'expiration du délai. Le site actuel ne permettant ni commande, ni paiement, ni conclusion de contrat au moyen d'une interface en ligne, aucune fonctionnalité de rétractation en ligne n'est requise à ce jour. Si une telle interface est ultérieurement mise en place, Le Oui Parfait adaptera le parcours de commande et les présentes CGV avant son ouverture au public.
+                    Lorsqu'il bénéficie de ce droit, le Client peut utiliser le formulaire figurant en annexe 2 ou adresser toute déclaration non ambiguë à contact@leouiparfait.com ou au siège social avant l'expiration du délai. Le site actuel ne permettant ni commande, ni paiement, ni conclusion de contrat au moyen d'une interface en ligne, aucune fonctionnalité de rétractation en ligne n'est requise à ce jour. Si une telle interface est ultérieurement mise en place, Le Oui Parfait adaptera le parcours de commande et les présentes CGV avant son ouverture au public.
                   </p>
                 </div>
                 <div>
@@ -721,7 +721,7 @@ export default function Conditions() {
                   Le Oui Parfait traite les données nécessaires à la gestion des demandes, devis, contrats, paiements, prestataires, application, communication, sécurité et obligations légales. Les finalités, bases juridiques, destinataires, durées de conservation, transferts éventuels et droits des personnes sont détaillés dans la politique de confidentialité accessible sur le site et dans l'application.
                 </p>
                 <p>
-                  Le Client peut exercer ses droits d'accès, rectification, effacement, limitation, opposition et portabilité, lorsqu'ils sont applicables, à l'adresse contact@leouiparfait.fr ou par courrier au siège. Il peut également introduire une réclamation auprès de la CNIL.
+                  Le Client peut exercer ses droits d'accès, rectification, effacement, limitation, opposition et portabilité, lorsqu'ils sont applicables, à l'adresse contact@leouiparfait.com ou par courrier au siège. Il peut également introduire une réclamation auprès de la CNIL.
                 </p>
                 <p>
                   Le Client s'engage à ne transmettre des données sensibles concernant ses invités - santé, allergies, religion, handicap ou régime alimentaire - que lorsqu'elles sont nécessaires, exactes et communiquées de manière sécurisée. Il informe les personnes concernées lorsque cela lui incombe.
@@ -783,7 +783,7 @@ export default function Conditions() {
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">25.1 Réclamation préalable</h3>
                   <p>
-                    Toute réclamation est adressée par écrit à contact@leouiparfait.fr ou au siège social, avec le numéro de dossier, les faits, la demande et les pièces utiles. Le Oui Parfait accuse réception et s'efforce d'apporter une réponse motivée dans un délai raisonnable, en principe sous trente jours.
+                    Toute réclamation est adressée par écrit à contact@leouiparfait.com ou au siège social, avec le numéro de dossier, les faits, la demande et les pièces utiles. Le Oui Parfait accuse réception et s'efforce d'apporter une réponse motivée dans un délai raisonnable, en principe sous trente jours.
                   </p>
                 </div>
                 <div>
@@ -997,7 +997,7 @@ export default function Conditions() {
                   À compléter et à envoyer uniquement si vous souhaitez vous rétracter d'un contrat pour lequel le droit de rétractation est applicable.
                 </p>
                 <p>
-                  À l'attention de LE OUI PARFAIT, 25 rue de Ponthieu, 75008 Paris - contact@leouiparfait.fr
+                  À l'attention de LE OUI PARFAIT, 25 rue de Ponthieu, 75008 Paris - contact@leouiparfait.com
                 </p>
                 <p>
                   Je vous notifie par la présente ma rétractation du contrat portant sur la prestation suivante :

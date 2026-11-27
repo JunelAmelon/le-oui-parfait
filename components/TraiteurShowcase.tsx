@@ -113,7 +113,7 @@ const FAQ_ITEMS = [
   { q: 'Comment obtenir un devis ?', a: 'Par téléphone ou via le formulaire de contact : quelques informations suffisent pour vous préparer une proposition.' },
 ];
 
-const CONTACT = { phone: '+33687217118', phoneDisplay: '06 87 21 71 18', email: 'contact@leouiparfait.fr' };
+const CONTACT = { phone: '+33687217118', phoneDisplay: '06 87 21 71 18', email: 'contact@leouiparfait.com' };
 
 const WA_TRAITEUR_HREF = `https://wa.me/33687217118?text=${encodeURIComponent('Bonjour Le Oui Parfait\u00a0! Je viens de visiter votre page traiteur et souhaite en savoir plus sur Le Traiteur Parfait pour mon mariage.')}`;
 const WA_CONTACT_HREF = `https://wa.me/33687217118?text=${encodeURIComponent('Bonjour Le Oui Parfait\u00a0! Je souhaite en savoir plus sur votre service traiteur pour mon mariage.')}`;

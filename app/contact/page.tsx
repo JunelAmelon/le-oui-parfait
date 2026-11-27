@@ -29,7 +29,7 @@ const contactLocalBusinessJsonLd = {
   url: 'https://leouiparfait.com/contact',
   image: ['https://leouiparfait.com/logo-horizontal.png'],
   telephone: '+33 6 87 21 71 18',
-  email: 'contact@leouiparfait.fr',
+  email: 'contact@leouiparfait.com',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '19 rue Albert-Remy',
@@ -92,10 +92,10 @@ export default function ContactPage() {
                     +33 6 87 21 71 18
                   </a>
                   <a
-                    href="mailto:contact@leouiparfait.fr"
+                    href="mailto:contact@leouiparfait.com"
                     className="text-center uppercase tracking-[0.25em] text-[10px] border border-[#88b7b5] bg-[#88b7b5] text-white px-6 py-3 rounded-full hover:bg-[#6fa5a3] hover:border-[#6fa5a3] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#88b7b5]/40"
                   >
-                    contact@leouiparfait.fr
+                    contact@leouiparfait.com
                   </a>
                 </div>
               </div>

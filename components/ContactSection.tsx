@@ -96,7 +96,7 @@ export function ContactSection() {
               </div>
               <div>
                 <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
-                <p className="text-gray-600">contact@leouiparfait.fr</p>
+                <p className="text-gray-600">contact@leouiparfait.com</p>
               </div>
             </div>
 

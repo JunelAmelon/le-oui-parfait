@@ -115,10 +115,10 @@ export function Footer() {
                 +33 6 87 21 71 18
               </a>
               <a
-                href="mailto:contact@leouiparfait.fr"
+                href="mailto:contact@leouiparfait.com"
                 className="block text-gray-600 hover:text-gray-800 transition"
               >
-                contact@leouiparfait.fr
+                contact@leouiparfait.com
               </a>
             </div>
             <div className="flex gap-3">

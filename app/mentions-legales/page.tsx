@@ -54,7 +54,7 @@ export default function MentionsLegales() {
                   </p>
                   <p>
                     <strong>Directeur de la publication :</strong> Junel BOKO ASSOGBA<br />
-                    <strong>Contact :</strong> contact@leouiparfait.com<br />
+                    <strong>Contact :</strong> contact@leouiparfait.fr<br />
                     <strong>Téléphone :</strong> +33 6 87 21 71 18
                   </p>
                 </div>
@@ -106,7 +106,7 @@ export default function MentionsLegales() {
                     Les informations contenues sur ce site sont aussi précises que possible et le site est périodiquement mis à jour, mais peut toutefois contenir des inexactitudes, des omissions ou des lacunes.
                   </p>
                   <p>
-                    Si vous constatez une lacune, erreur ou ce qui paraît être un dysfonctionnement, merci de bien vouloir le signaler par email à contact@leouiparfait.com en décrivant le problème de la manière la plus précise possible.
+                    Si vous constatez une lacune, erreur ou ce qui paraît être un dysfonctionnement, merci de bien vouloir le signaler par email à contact@leouiparfait.fr en décrivant le problème de la manière la plus précise possible.
                   </p>
                   <p>
                     Le Oui Parfait décline toute responsabilité :
@@ -149,7 +149,7 @@ export default function MentionsLegales() {
                   </p>
                   <p>
                     Pour exercer ce droit, veuillez nous contacter à l'adresse suivante :<br />
-                    <strong>Email :</strong> contact@leouiparfait.com<br />
+                    <strong>Email :</strong> contact@leouiparfait.fr<br />
                     <strong>Courrier :</strong> Le Oui Parfait - Service DPO, 25 rue de Ponthieu 75008 Paris
                   </p>
                   <p>

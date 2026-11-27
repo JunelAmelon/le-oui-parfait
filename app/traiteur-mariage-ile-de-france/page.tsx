@@ -3,7 +3,7 @@ import { Footer } from '@/components/Footer';
 import { TraiteurShowcase } from '@/components/TraiteurShowcase';
 import type { Metadata } from 'next';
 
-const url = 'https://leouiparfait.com/traiteur';
+const url = 'https://leouiparfait.com/traiteur-mariage-ile-de-france';
 
 export const metadata: Metadata = {
   title: 'Le Traiteur Parfait | Traiteur mariage & événements',

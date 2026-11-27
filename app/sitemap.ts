@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/contact`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${baseUrl}/portfolio`, priority: 0.8, changeFrequency: 'monthly' },
     { url: `${baseUrl}/lieux`, priority: 0.8, changeFrequency: 'monthly' },
+    { url: `${baseUrl}/traiteur-mariage-ile-de-france`, priority: 0.9, changeFrequency: 'monthly' },
     { url: `${baseUrl}/a-propos`, priority: 0.7, changeFrequency: 'monthly' },
     { url: `${baseUrl}/espace-client`, priority: 0.6, changeFrequency: 'monthly' },
     { url: `${baseUrl}/ile-de-france`, priority: 0.8, changeFrequency: 'monthly' },

@@ -218,7 +218,7 @@ export function TraiteurShowcase() {
       {/* ============ 1 - HERO - video plein cadre + degrade lateral ============ */}
       <section className="relative min-h-[590px] flex items-center py-16 px-[7%] overflow-hidden bg-[#373042]">
         <video
-          src="https://www.pexels.com/fr-fr/download/video/4555805/"
+          src="/traiteur/video-hero.mp4"
           autoPlay
           loop
           muted
@@ -346,6 +346,10 @@ export function TraiteurShowcase() {
       {/* ============ 3 - PRESTATIONS - pellicule photo (Design 2) ============ */}
       <section id="services" aria-label="Nos prestations" className="scroll-mt-24">
         <div className="prest-view">
+          <div className="prest-label">
+            <span>Nos</span>
+            <strong className="font-baskerville">Prestations</strong>
+          </div>
           <div className="prest-scroll">
             <div className="prest-track">
             {[0, 1].map(g => (
@@ -366,6 +370,9 @@ export function TraiteurShowcase() {
         </div>
         <style>{`
           .prest-view{display:flex;background:#88b7b5;padding:6px 0}
+          .prest-label{flex-shrink:0;display:flex;flex-direction:column;justify-content:center;align-self:stretch;padding:0 28px 0 30px;margin-right:14px;border-right:1px solid rgba(255,255,255,.4);color:#fff}
+          .prest-label span{font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;opacity:.85;margin-bottom:2px}
+          .prest-label strong{font-size:26px;font-weight:600;line-height:1.05;font-style:italic}
           .prest-scroll{display:flex;align-items:center;flex:1;min-width:0;overflow:hidden}
           .prest-track{display:flex;width:max-content;animation:prest-run 50s linear infinite}
           .prest-group{display:flex;flex-shrink:0;gap:6px;padding-right:6px}
@@ -379,6 +386,7 @@ export function TraiteurShowcase() {
           .prest-new{position:absolute;top:10px;left:10px;z-index:1;background:#b99fe3;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:6px 9px}
           #services:hover .prest-track,#services:focus-within .prest-track{animation-play-state:paused}
           @keyframes prest-run{to{transform:translateX(-50%)}}
+          @media (max-width:640px){.prest-label{padding:0 14px 0 16px;margin-right:8px}.prest-label strong{font-size:19px}}
           @media (prefers-reduced-motion:reduce){.prest-scroll{overflow-x:auto}.prest-track{animation:none}.prest-group[aria-hidden]{display:none}}
         `}</style>
       </section>
@@ -460,7 +468,7 @@ export function TraiteurShowcase() {
           {[
             '/traiteur/labo-cuisine.jpg',
             '/traiteur/labo-cheffe.jpg',
-            'https://images.pexels.com/photos/6897406/pexels-photo-6897406.jpeg?auto=compress&cs=tinysrgb&w=600',
+            '/traiteur/labo-3.jpg',
             '/Cheffe%20Hata%20en%20pleine%20cr%C3%A9ation%20culinaire.png',
           ].map((src, i) => (
             <div key={i} className="relative h-[160px] lg:h-[190px] overflow-hidden">
@@ -567,10 +575,10 @@ export function TraiteurShowcase() {
         {/* Mosaïque vidéos : une grande + quatre */}
         <div className="grid grid-cols-2 lg:grid-cols-4 lg:grid-rows-2 gap-3 lg:gap-4 max-w-6xl mx-auto lg:h-[520px]">
           {[
-            'https://www.pexels.com/fr-fr/download/video/28368576/',
-            'https://www.pexels.com/fr-fr/download/video/37141469/',
+            '/traiteur/video-13.mp4',
+            '/traiteur/video-15.mp4',
             '/traiteur/video-4.mp4',
-            'https://www.pexels.com/fr-fr/download/video/36581780/',
+            '/traiteur/video-14.mp4',
             '/traiteur/video-8.mp4',
           ].map((src, i) => (
             <div key={src} className={`relative overflow-hidden bg-[#ece4f0] h-[200px] lg:h-auto ${i === 0 ? 'col-span-2 row-span-2 h-[260px] lg:h-auto' : ''}`}>

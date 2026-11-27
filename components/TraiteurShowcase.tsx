@@ -731,7 +731,7 @@ export function TraiteurShowcase() {
           {/* Contenu */}
           <div className="px-7 py-7 text-white">
             <p className="text-[15px] leading-[1.75] text-white/80 mb-6">
-              Le site dédié au Traiteur Parfait est en cours de création. En attendant, notre équipe est disponible pour échanger sur votre projet et composer votre menu sur mesure.
+              Le site du Traiteur Parfait fait actuellement peau neuve : de nouvelles fonctionnalités arrivent bientôt pour vous offrir une expérience encore plus riche. En attendant, notre équipe reste disponible pour échanger sur votre projet et composer votre menu sur mesure.
             </p>
             <p className="text-[13px] text-white/55 mb-4">Souhaitez-vous entrer en contact&nbsp;? Laissez-nous un message sur WhatsApp&nbsp;:</p>
             <a

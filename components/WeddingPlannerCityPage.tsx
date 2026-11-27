@@ -115,14 +115,14 @@ export function WeddingPlannerCityPage({ city }: Props) {
                 <div className="relative aspect-[4/5] lg:aspect-[4/4.6] overflow-hidden rounded-2xl shadow-[0_18px_45px_rgba(25,20,33,0.12)]">
                   <Image
                     src={city.image}
-                    alt={`Mariage à ${city.name} — Le Oui Parfait`}
+                    alt={`Mariage à ${city.name} - Le Oui Parfait`}
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"
                   />
                   <div className="absolute left-4 bottom-4 right-4 sm:right-auto inline-flex items-center gap-2 bg-white/95 backdrop-blur-sm border border-[#e8e0dc] rounded-full px-4 py-2.5 text-[11px] sm:text-[12px] text-[#4B4456] shadow-lg">
                     <MapPin className="w-4 h-4 text-[#88b7b5] flex-shrink-0" />
-                    {city.badgeText ?? `Basés à Ris-Orangis — à quelques minutes de ${city.name}`}
+                    {city.badgeText ?? `Basés à Ris-Orangis - à quelques minutes de ${city.name}`}
                   </div>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export function WeddingPlannerCityPage({ city }: Props) {
                 </div>
                 <p className="font-baskerville text-4xl text-[#4B4456] mb-2">5,0<span className="text-2xl text-[#4B4456]/60">/5</span></p>
                 <p className="text-[15px] text-[#5A5A5A] leading-relaxed">
-                  Note moyenne de nos mariés — 16 avis sur mariages.net, l’annuaire de référence des professionnels du mariage.
+                  Note moyenne de nos mariés - 16 avis sur mariages.net, l’annuaire de référence des professionnels du mariage.
                 </p>
               </div>
 

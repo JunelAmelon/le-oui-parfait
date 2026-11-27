@@ -46,7 +46,7 @@ export function AboutSection() {
             </h2>
 
             <p className="text-gray-600 leading-relaxed mb-8 text-[16px]">
-              Le Oui Parfait est bien plus qu'un organisateur de mariage — nous sommes des conteurs d'amour et de détails. Nous apportons émotion, beauté et équilibre parfait à chaque célébration.
+              Le Oui Parfait est bien plus qu'un organisateur de mariage - nous sommes des conteurs d'amour et de détails. Nous apportons émotion, beauté et équilibre parfait à chaque célébration.
             </p>
 
             <div className="w-full h-[1px] bg-gray-300 mb-6"></div>
@@ -164,7 +164,7 @@ export function AboutSection() {
           </h2>
 
           <p className="text-gray-600 leading-relaxed mb-8 text-[16px]">
-            Le Oui Parfait est bien plus qu'un organisateur de mariage — nous sommes des conteurs d'amour et de détails. Nous apportons émotion, beauté et équilibre parfait à chaque célébration.
+            Le Oui Parfait est bien plus qu'un organisateur de mariage - nous sommes des conteurs d'amour et de détails. Nous apportons émotion, beauté et équilibre parfait à chaque célébration.
           </p>
 
           <div className="w-full h-[1px] bg-gray-300 mb-6"></div>

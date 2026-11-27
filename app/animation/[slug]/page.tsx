@@ -62,9 +62,9 @@ const animations: AnimationDetail[] = [
       'En cas d’installation extérieure, une tente ou un parasol peut être envisagé selon les conditions météorologiques.',
     ],
     images: [
-      { src: '/COIN CHICHE FORMAT PORTRAIT EN INTERIEUR.png', alt: 'Coin Chicha — ambiance orientale' },
-      { src: '/COIN CHICHE FORMAT PORTRAIT.png', alt: 'Coin Chicha — mise en scène' },
-      { src: '/CHICHA.png', alt: 'Coin Chicha — détail' },
+      { src: '/COIN CHICHE FORMAT PORTRAIT EN INTERIEUR.png', alt: 'Coin Chicha - ambiance orientale' },
+      { src: '/COIN CHICHE FORMAT PORTRAIT.png', alt: 'Coin Chicha - mise en scène' },
+      { src: '/CHICHA.png', alt: 'Coin Chicha - détail' },
       { src: '/PLATEAU COIN CHICHA.png', alt: 'PLATEAU COIN CHICHA' },
     ],
   },
@@ -93,10 +93,10 @@ const animations: AnimationDetail[] = [
     notesTitle: 'À noter',
     notes: ['Au-delà de 100 personnes, un ajustement tarifaire sera appliqué selon le nombre de convives.'],
     images: [
-      { src: '/STAND EXT  CUP CAKE.png', alt: 'Stand Oui Pancake — présentation' },
-      { src: '/BARQUETTE PUNCAKE.png', alt: 'Stand Oui Pancake — service' },
-      { src: '/BROCHETTE CAKE.png', alt: 'Stand Oui Pancake — détails' },
-      { src: '/Pot rond cake.png', alt: 'Stand Oui Pancake — ambiance' },
+      { src: '/STAND EXT  CUP CAKE.png', alt: 'Stand Oui Pancake - présentation' },
+      { src: '/BARQUETTE PUNCAKE.png', alt: 'Stand Oui Pancake - service' },
+      { src: '/BROCHETTE CAKE.png', alt: 'Stand Oui Pancake - détails' },
+      { src: '/Pot rond cake.png', alt: 'Stand Oui Pancake - ambiance' },
       { src: '/machine piuncake mini.png', alt: 'machine piuncake mini' },
     ],
   },
@@ -126,7 +126,7 @@ const animations: AnimationDetail[] = [
       'Personnalisation possible selon l’univers de votre mariage',
     ],
     images: [
-      { src: '/360 COUPLE.png', alt: 'Photobooth 360 — souvenir' },
+      { src: '/360 COUPLE.png', alt: 'Photobooth 360 - souvenir' },
     ],
   },
   {
@@ -156,9 +156,9 @@ const animations: AnimationDetail[] = [
     notesTitle: 'À noter',
     notes: ['Modèle susceptible de varier selon disponibilité.'],
     images: [
-      { src: '/photoboot-mirror.png', alt: 'Miroir Photobooth — animation' },
-      { src: '/photoboot-mirror-rendu (1).jpg', alt: 'Miroir Photobooth — souvenir' },
-      { src: '/photoboot-mirror-rendu (2).jpg', alt: 'Miroir Photobooth — souvenir' },
+      { src: '/photoboot-mirror.png', alt: 'Miroir Photobooth - animation' },
+      { src: '/photoboot-mirror-rendu (1).jpg', alt: 'Miroir Photobooth - souvenir' },
+      { src: '/photoboot-mirror-rendu (2).jpg', alt: 'Miroir Photobooth - souvenir' },
     ],
   },
   {
@@ -187,12 +187,12 @@ const animations: AnimationDetail[] = [
       'Borne compacte et facilement intégrable à différents espaces',
     ],
     images: [
-      { src: '/photoboot-classique (6).png', alt: 'Photobooth Classique — animation' },
-      { src: '/photoboot-classique (1).jpg', alt: 'Photobooth Classique — animation' },
-      { src: '/photoboot-classique (2).jpg', alt: 'Photobooth Classique — animation' },
-      { src: '/photoboot-classique (3).jpg', alt: 'Photobooth Classique — animation' },
-      { src: '/photoboot-classique (4).jpg', alt: 'Photobooth Classique — animation' },
-      { src: '/photoboot-classique (5).jpg', alt: 'Photobooth Classique — animation' },
+      { src: '/photoboot-classique (6).png', alt: 'Photobooth Classique - animation' },
+      { src: '/photoboot-classique (1).jpg', alt: 'Photobooth Classique - animation' },
+      { src: '/photoboot-classique (2).jpg', alt: 'Photobooth Classique - animation' },
+      { src: '/photoboot-classique (3).jpg', alt: 'Photobooth Classique - animation' },
+      { src: '/photoboot-classique (4).jpg', alt: 'Photobooth Classique - animation' },
+      { src: '/photoboot-classique (5).jpg', alt: 'Photobooth Classique - animation' },
     ],
   },
   {
@@ -223,10 +223,10 @@ const animations: AnimationDetail[] = [
     notesTitle: 'Options',
     notes: ['Granités', 'Barbe à papa', 'Bonbon personnalisé au nom des mariés', 'Letter cake aux initiales des mariés'],
     images: [
-      { src: '/candy-bar (3).PNG', alt: 'Candy Bar & Cup Cake — présentation' },
-      { src: '/candy-bar (1).JPG', alt: 'Candy Bar & Cup Cake — détails' },
-      { src: '/candy-bar (2).PNG', alt: 'Candy Bar & Cup Cake — détails' },
-      { src: '/candy-bar (1).PNG', alt: 'Candy Bar & Cup Cake — détails' },
+      { src: '/candy-bar (3).PNG', alt: 'Candy Bar & Cup Cake - présentation' },
+      { src: '/candy-bar (1).JPG', alt: 'Candy Bar & Cup Cake - détails' },
+      { src: '/candy-bar (2).PNG', alt: 'Candy Bar & Cup Cake - détails' },
+      { src: '/candy-bar (1).PNG', alt: 'Candy Bar & Cup Cake - détails' },
     ],
   },
   {
@@ -234,7 +234,7 @@ const animations: AnimationDetail[] = [
     menuTitle: 'La Maison du Ti’Punch',
     eyebrow: 'Animations Mariage',
     title: 'La Maison du Ti’Punch',
-    subtitle: 'Bar à Rhum by Le Oui Parfait — une animation festive et dépaysante.',
+    subtitle: 'Bar à Rhum by Le Oui Parfait - une animation festive et dépaysante.',
     heroImage: '/bar-rhum (1).png',
     price: 'À partir de 649€ HT',
     paymentHint: 'Paiement en 3 ou 4 fois sans frais',
@@ -258,9 +258,9 @@ const animations: AnimationDetail[] = [
       'Coin tradition des îles : ensemble de petite table d’ambiance avec jeu de dominos et/ou jeu de cartes, pour offrir à vos invités un moment de partage inspiré des traditions créoles.',
     ],
     images: [
-      { src: '/bar-rhum (1).jpg', alt: 'La Maison du Ti’Punch — bar à rhum' },
-      { src: '/bar-rhum (2).jpg', alt: 'La Maison du Ti’Punch — dégustation' },
-      { src: '/bar-rhum (1).png', alt: 'La Maison du Ti’Punch — ambiance' },
+      { src: '/bar-rhum (1).jpg', alt: 'La Maison du Ti’Punch - bar à rhum' },
+      { src: '/bar-rhum (2).jpg', alt: 'La Maison du Ti’Punch - dégustation' },
+      { src: '/bar-rhum (1).png', alt: 'La Maison du Ti’Punch - ambiance' },
     ],
   },
 ];
@@ -293,7 +293,7 @@ export default async function AnimationDetailPage(props: { params: Promise<{ slu
   const notesIllustration = (() => {
     switch (data.slug) {
       case 'coin-chicha':
-        return { src: '/coin-chicha-interieur.jpg', alt: 'Coin Chicha — intérieur' };
+        return { src: '/coin-chicha-interieur.jpg', alt: 'Coin Chicha - intérieur' };
       case 'stand-oui-pancake':
         return { src: '/stand-oui-pancake 2.jpg', alt: 'Stand Oui Pancake' };
       case 'photobooth-360':

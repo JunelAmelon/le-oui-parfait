@@ -10,12 +10,12 @@ import { getDeptPillarContent } from '@/lib/deptPillarContent';
 
 const offers = [
   {
-    name: 'Organisation complète — Signature',
+    name: 'Organisation complète - Signature',
     price: 'Organisation complète à partir de 3 500 €',
     href: '/tarifs/offre-signature',
     cta: 'Découvrir l’offre Signature',
     image: '/offre-signature.png',
-    alt: 'Offre Signature — Mariage clé en main',
+    alt: 'Offre Signature - Mariage clé en main',
     text: [
       'Vous souhaitez nous confier votre mariage de A à Z ? Notre formule Signature a été conçue pour les couples qui souhaitent être accompagnés dès les premières étapes de leur projet.',
       'Nous travaillons avec vous sur la construction du mariage, la recherche et la sélection des prestataires, l’organisation du planning, le suivi du budget, les rendez-vous, les différents éléments liés à votre réception ainsi que la préparation du Jour J.',
@@ -23,11 +23,11 @@ const offers = [
     ],
   },
   {
-    name: 'Organisation partielle — Élégance',
+    name: 'Organisation partielle - Élégance',
     href: '/tarifs/offre-elegance',
     cta: 'Découvrir l’offre Élégance',
     image: '/offre-elegance.png',
-    alt: 'Offre Élégance — Organisation partielle',
+    alt: 'Offre Élégance - Organisation partielle',
     text: [
       'Votre mariage est déjà commencé mais vous avez besoin d’aide pour la suite ? Il n’est pas toujours nécessaire de recommencer toute l’organisation depuis le début. Avec notre formule Élégance, nous reprenons votre projet là où vous en êtes.',
       'Certains prestataires sont déjà réservés ? Votre lieu est choisi ? Plusieurs décisions sont déjà prises ? Nous faisons le point avec vous sur ce qui a été réalisé, ce qui reste à organiser et les éléments qui nécessitent encore notre intervention.',
@@ -35,12 +35,12 @@ const offers = [
     ],
   },
   {
-    name: 'Coordination Jour J — Harmonie',
+    name: 'Coordination Jour J - Harmonie',
     price: 'Coordination Jour J à partir de 1 190 €',
     href: '/tarifs/offre-harmonie',
     cta: 'Découvrir l’offre Harmonie',
     image: '/offre-harmonie.png',
-    alt: 'Offre Harmonie — Coordination du jour J',
+    alt: 'Offre Harmonie - Coordination du jour J',
     text: [
       'Vous avez organisé votre mariage et souhaitez maintenant en profiter pleinement ? Notre formule Harmonie est dédiée aux couples ayant réalisé leurs préparatifs eux-mêmes mais souhaitant confier la coordination finale à une équipe professionnelle.',
       'Avant votre mariage, nous reprenons votre organisation, vos prestataires, votre planning et les informations indispensables au bon déroulement de la journée.',
@@ -314,7 +314,7 @@ export function DeptPillarPage({ dept }: { dept: IdFDepartment }) {
                   {[1, 2, 3, 4, 5].map((i) => (
                     <Star key={i} className="w-4 h-4 text-amber-400 fill-amber-400" />
                   ))}
-                  <span className="ml-2 text-[13px] text-[#5A5A5A]">5,0/5 — 16 avis sur mariages.net</span>
+                  <span className="ml-2 text-[13px] text-[#5A5A5A]">5,0/5 - 16 avis sur mariages.net</span>
                 </div>
               </div>
             </div>
@@ -403,7 +403,7 @@ export function DeptPillarPage({ dept }: { dept: IdFDepartment }) {
               {content.ctaText}
             </p>
             <p className="text-white/50 text-[13px] uppercase tracking-[0.2em] mb-8">
-              Le Oui Parfait — Wedding Planner &amp; Designer — Showroom à Ris-Orangis (91)
+              Le Oui Parfait - Wedding Planner &amp; Designer - Showroom à Ris-Orangis (91)
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Link

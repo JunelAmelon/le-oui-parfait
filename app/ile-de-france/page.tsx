@@ -81,7 +81,7 @@ export default function IleDeFrancePage() {
                 href={`/ile-de-france/${d.slug}`}
                 className="px-3 py-1.5 rounded-full bg-white/90 text-[#4B4456] text-xs font-medium hover:bg-white transition"
               >
-                {d.code} · {d.name}
+                {d.code} - {d.name}
               </Link>
             ))}
           </div>

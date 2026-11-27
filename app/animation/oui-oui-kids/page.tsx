@@ -96,7 +96,7 @@ export default function OuiOuiKidsPage() {
           <div className="absolute inset-0">
             <Image
               src="/hero%20section%20animation%20enfant%20le%20oui%20parfait.png"
-              alt="Oui Oui Kids — animation enfants Le Oui Parfait"
+              alt="Oui Oui Kids - animation enfants Le Oui Parfait"
               fill
               className="object-cover"
               priority
@@ -339,7 +339,7 @@ export default function OuiOuiKidsPage() {
           </div>
         </section>
 
-        {/* ===== Partenaire — Maison des 4A (photo gérante) ===== */}
+        {/* ===== Partenaire - Maison des 4A (photo gérante) ===== */}
         <section className="py-16 lg:py-20 bg-[#f4f1f7]">
           <div className="container mx-auto px-6 max-w-5xl">
             <div className="text-center mb-10">
@@ -355,7 +355,7 @@ export default function OuiOuiKidsPage() {
             <div className="relative w-full aspect-[4/3] overflow-hidden bg-white border border-[#e8e0dc] shadow-[0_18px_45px_rgba(25,20,33,0.10)]">
               <Image
                 src="/g%C3%A9rante%20partenaire.jpeg"
-                alt="La gérante de Maison des 4A — partenaire de Le Oui Parfait"
+                alt="La gérante de Maison des 4A - partenaire de Le Oui Parfait"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 1024px"

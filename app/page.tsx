@@ -51,7 +51,7 @@ export default function Home() {
         <section className="py-5 bg-white">
           <div className="container mx-auto px-4 sm:px-6 text-center">
             <p className="text-[13px] text-[#4B4456]/60">
-              Basés à Ris-Orangis (91) —{' '}
+              Basés à Ris-Orangis (91) -{' '}
               <Link
                 href="/ile-de-france/91-essonne"
                 className="text-[#88b7b5]/80 hover:text-[#6fa3a1] hover:underline transition"

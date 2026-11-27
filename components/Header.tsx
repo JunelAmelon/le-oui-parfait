@@ -58,7 +58,7 @@ export function Header() {
               <button
                 type="button"
                 className={`text-[12px] font-sans uppercase tracking-[0.15em] transition ${
-                  pathname === '/services' || pathname === '/lieux'
+                  pathname === '/services' || pathname === '/lieux' || pathname === '/traiteur'
                     ? 'text-[#88b7b5] font-semibold'
                     : 'text-[#4B4456] hover:text-[#88b7b5]'
                 }`}
@@ -83,6 +83,13 @@ export function Header() {
                     onClick={() => setDesktopPrestationOpen(false)}
                   >
                     Service
+                  </Link>
+                  <Link
+                    href="/traiteur"
+                    className="block px-5 py-3 text-[12px] font-sans uppercase tracking-[0.15em] text-[#4B4456] hover:bg-gray-50 hover:text-[#88b7b5] transition"
+                    onClick={() => setDesktopPrestationOpen(false)}
+                  >
+                    Traiteur
                   </Link>
                   <Link
                     href="/lieux"
@@ -229,6 +236,16 @@ export function Header() {
                     }}
                   >
                     <span>Service</span>
+                  </Link>
+                  <Link
+                    href="/traiteur"
+                    className="flex justify-between items-center pl-10 pr-6 py-[16px] text-[12px] font-sans font-medium tracking-[1.5px] uppercase text-[#4B4456] hover:bg-white transition-colors"
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      setMobilePrestationOpen(false);
+                    }}
+                  >
+                    <span>Traiteur</span>
                   </Link>
                   <Link
                     href="/lieux"

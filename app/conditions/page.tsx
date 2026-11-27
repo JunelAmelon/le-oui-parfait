@@ -9,12 +9,12 @@ const url = 'https://leouiparfait.com/conditions';
 export const metadata: Metadata = {
   title: 'Conditions générales de vente | Le Oui Parfait',
   description:
-    'Conditions générales de vente et de prestations de services Le Oui Parfait — version applicable à compter du 5 août 2026.',
+    'Conditions générales de vente et de prestations de services Le Oui Parfait - version applicable à compter du 5 août 2026.',
   alternates: { canonical: url },
   openGraph: {
     title: 'Conditions générales de vente | Le Oui Parfait',
     description:
-      'Conditions générales de vente et de prestations de services Le Oui Parfait — version applicable à compter du 5 août 2026.',
+      'Conditions générales de vente et de prestations de services Le Oui Parfait - version applicable à compter du 5 août 2026.',
     url,
     type: 'website',
   },
@@ -47,7 +47,7 @@ export default function Conditions() {
       <main>
         <HeroPage
           title="Conditions Générales de Vente"
-          subtitle="L'art de sublimer chaque instant — Wedding planning • coordination • événements • animations • services numériques • formations. Version applicable à compter du 5 août 2026."
+          subtitle="L'art de sublimer chaque instant - Wedding planning • coordination • événements • animations • services numériques • formations. Version applicable à compter du 5 août 2026."
           backgroundImage="cgv.png"
         />
 
@@ -88,11 +88,11 @@ export default function Conditions() {
               </div>
               <InfoTable
                 rows={[
-                  ['Société', 'LE OUI PARFAIT — SASU au capital de 100 €'],
-                  ['RCS / SIREN', 'RCS Paris — SIREN 102 662 236'],
+                  ['Société', 'LE OUI PARFAIT - SASU au capital de 100 €'],
+                  ['RCS / SIREN', 'RCS Paris - SIREN 102 662 236'],
                   ['Siège social', '25 rue de Ponthieu, 75008 Paris'],
                   ['Showroom clientèle', '19 rue Albert-Rémy, 91130 Ris-Orangis'],
-                  ['Contact', 'contact@leouiparfait.com — +33 (0)6 87 21 71 18'],
+                  ['Contact', 'contact@leouiparfait.com - +33 (0)6 87 21 71 18'],
                   ['Version', '5 août 2026'],
                 ]}
               />
@@ -142,7 +142,7 @@ export default function Conditions() {
 
             {/* Article 1 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 1 — IDENTITÉ DU PROFESSIONNEL</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 1 - IDENTITÉ DU PROFESSIONNEL</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>Les présentes conditions générales sont proposées par :</p>
                 <InfoTable
@@ -150,9 +150,9 @@ export default function Conditions() {
                     ['Dénomination', 'LE OUI PARFAIT'],
                     ['Forme', 'Société par actions simplifiée unipersonnelle (SASU)'],
                     ['Capital social', '100 €'],
-                    ['Immatriculation', 'RCS Paris — SIREN 102 662 236'],
+                    ['Immatriculation', 'RCS Paris - SIREN 102 662 236'],
                     ['SIRET', '102 662 236 00011'],
-                    ['Code APE', '93.29Z — Autres activités récréatives et de loisirs'],
+                    ['Code APE', '93.29Z - Autres activités récréatives et de loisirs'],
                     ['TVA intracommunautaire', 'FR80 102 662 236'],
                     ['Siège social', '25 rue de Ponthieu, 75008 Paris'],
                     ['Showroom', '19 rue Albert-Rémy, 91130 Ris-Orangis'],
@@ -169,7 +169,7 @@ export default function Conditions() {
 
             {/* Article 2 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 2 — OBJET, CHAMP D'APPLICATION ET DÉFINITIONS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 2 - OBJET, CHAMP D'APPLICATION ET DÉFINITIONS</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>Les présentes CGV régissent les prestations vendues par Le Oui Parfait aux consommateurs, notamment :</p>
                 <ul className="list-disc pl-6 space-y-2">
@@ -205,7 +205,7 @@ export default function Conditions() {
 
             {/* Article 3 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 3 — DOCUMENTS CONTRACTUELS ET CANAUX DE VENTE</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 3 - DOCUMENTS CONTRACTUELS ET CANAUX DE VENTE</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>Le contrat est constitué, par ordre de priorité décroissante, des documents suivants :</p>
                 <ul className="list-disc pl-6 space-y-2">
@@ -229,7 +229,7 @@ export default function Conditions() {
 
             {/* Article 4 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 4 — INFORMATION PRÉCONTRACTUELLE, DEVIS ET FORMATION DU CONTRAT</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 4 - INFORMATION PRÉCONTRACTUELLE, DEVIS ET FORMATION DU CONTRAT</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">4.1 Information et étude du projet</h3>
@@ -263,7 +263,7 @@ export default function Conditions() {
                     Aucune date n'est définitivement bloquée avant la formation du contrat et l'encaissement du premier acompte prévu. Pour une prestation intégrée, Le Oui Parfait procède à la réservation du sous-traitant ou fournisseur après réception des sommes nécessaires et selon ses conditions de disponibilité. Pour une prestation directe, la réservation n'est acquise qu'après acceptation du contrat du prestataire et paiement de l'acompte demandé par celui-ci.
                   </p>
                   <p className="mt-2">
-                    <strong>Contrats à distance</strong> — Lorsqu'un contrat est conclu en ligne, par courriel, téléphone ou hors établissement, les règles relatives à l'information précontractuelle et au droit de rétractation s'appliquent dans les conditions de l'article 13.
+                    <strong>Contrats à distance</strong> - Lorsqu'un contrat est conclu en ligne, par courriel, téléphone ou hors établissement, les règles relatives à l'information précontractuelle et au droit de rétractation s'appliquent dans les conditions de l'article 13.
                   </p>
                 </div>
               </div>
@@ -271,7 +271,7 @@ export default function Conditions() {
 
             {/* Article 5 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 5 — NATURE DES PRESTATIONS ET OBLIGATION DE MOYENS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 5 - NATURE DES PRESTATIONS ET OBLIGATION DE MOYENS</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Le Oui Parfait est tenu d'une obligation de moyens : il mobilise son savoir-faire, son organisation, son réseau et les diligences raisonnablement attendues pour préparer et coordonner l'Événement conformément au devis. Sauf garantie écrite spécifique, Le Oui Parfait ne garantit ni un résultat artistique identique à une photographie d'inspiration, ni la disponibilité d'un prestataire précis avant réservation ferme, ni l'absence totale d'imprévu.
@@ -290,7 +290,7 @@ export default function Conditions() {
 
             {/* Article 6 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 6 — OBLIGATIONS ET COOPÉRATION DU CLIENT</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 6 - OBLIGATIONS ET COOPÉRATION DU CLIENT</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>La bonne exécution d'un projet de mariage suppose une coopération active. Le Client s'engage notamment à :</p>
                 <ul className="list-disc pl-6 space-y-2">
@@ -312,10 +312,10 @@ export default function Conditions() {
 
             {/* Article 7 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 7 — PRESTATIONS INTÉGRÉES, PRESTATAIRES DIRECTS ET SOUS-TRAITANTS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 7 - PRESTATIONS INTÉGRÉES, PRESTATAIRES DIRECTS ET SOUS-TRAITANTS</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <p>
-                  Le Oui Parfait peut recourir à des salariés, indépendants, fournisseurs, artistes, techniciens et sous-traitants. Pour chaque poste extérieur — notamment lieu, traiteur, photographe, vidéaste, DJ, fleuriste, décorateur, transporteur ou animateur — le devis indique s'il relève du modèle intégré ou du modèle direct.
+                  Le Oui Parfait peut recourir à des salariés, indépendants, fournisseurs, artistes, techniciens et sous-traitants. Pour chaque poste extérieur - notamment lieu, traiteur, photographe, vidéaste, DJ, fleuriste, décorateur, transporteur ou animateur - le devis indique s'il relève du modèle intégré ou du modèle direct.
                 </p>
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">7.1 Modèle intégré : Le Oui Parfait est le cocontractant du Client</h3>
@@ -343,7 +343,7 @@ export default function Conditions() {
                 </div>
                 <div className="bg-[#f4f1f7] p-5 rounded-lg">
                   <p className="text-sm">
-                    <strong>Principe contractuel</strong> — Le devis précise le modèle retenu. Intégré : Le Oui Parfait facture et encaisse, puis règle son partenaire et reste le cocontractant du Client. Direct : le Client contracte, reçoit la facture et règle directement le professionnel.
+                    <strong>Principe contractuel</strong> - Le devis précise le modèle retenu. Intégré : Le Oui Parfait facture et encaisse, puis règle son partenaire et reste le cocontractant du Client. Direct : le Client contracte, reçoit la facture et règle directement le professionnel.
                   </p>
                 </div>
               </div>
@@ -351,7 +351,7 @@ export default function Conditions() {
 
             {/* Article 8 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 8 — DEVIS GLOBAL, PRESTATIONS INTÉGRÉES ET CIRCUIT DES PAIEMENTS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 8 - DEVIS GLOBAL, PRESTATIONS INTÉGRÉES ET CIRCUIT DES PAIEMENTS</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">8.1 Devis global et prix contractuel</h3>
@@ -385,7 +385,7 @@ export default function Conditions() {
 
             {/* Article 9 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 9 — PRIX, TAXES ET FRAIS COMPLÉMENTAIRES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 9 - PRIX, TAXES ET FRAIS COMPLÉMENTAIRES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Les prix destinés aux consommateurs sont indiqués en euros toutes taxes comprises (TTC). Les tarifs « à partir de » sont indicatifs et dépendent notamment de la date, du lieu, du nombre d'invités, de la durée, de la complexité, du personnel, de la logistique et des options.
@@ -401,7 +401,7 @@ export default function Conditions() {
 
             {/* Article 10 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 10 — ACOMPTES, ÉCHÉANCIERS ET RETARDS DE PAIEMENT</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 10 - ACOMPTES, ÉCHÉANCIERS ET RETARDS DE PAIEMENT</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">10.1 Acompte et échéancier</h3>
@@ -432,7 +432,7 @@ export default function Conditions() {
 
             {/* Article 11 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 11 — APPLICATION MOBILE, ESPACE CLIENT ET ÉCHANGES ÉLECTRONIQUES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 11 - APPLICATION MOBILE, ESPACE CLIENT ET ÉCHANGES ÉLECTRONIQUES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Selon l'offre, Le Oui Parfait met à disposition une application ou un espace client permettant notamment de suivre le planning, les tâches, les validations, les documents, les acomptes et les échanges avec l'équipe.
@@ -451,10 +451,10 @@ export default function Conditions() {
 
             {/* Article 12 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 12 — VALIDATIONS, MODIFICATIONS ET PRESTATIONS SUPPLÉMENTAIRES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 12 - VALIDATIONS, MODIFICATIONS ET PRESTATIONS SUPPLÉMENTAIRES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
-                  Toute modification importante — date, lieu, nombre d'invités, budget, horaires, format de cérémonie, scénographie, traiteur, accès, installation, sécurité ou prestataires — doit être signalée immédiatement. Le Oui Parfait évalue son impact sur le prix, les délais et la faisabilité.
+                  Toute modification importante - date, lieu, nombre d'invités, budget, horaires, format de cérémonie, scénographie, traiteur, accès, installation, sécurité ou prestataires - doit être signalée immédiatement. Le Oui Parfait évalue son impact sur le prix, les délais et la faisabilité.
                 </p>
                 <p>
                   Une modification n'est opposable qu'après validation écrite d'un avenant, devis complémentaire, bon pour accord dans l'application ou courriel suffisamment précis. Le silence ne vaut pas acceptation, sauf mécanisme de validation expressément convenu pour un élément déterminé.
@@ -467,7 +467,7 @@ export default function Conditions() {
 
             {/* Article 13 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 13 — DROIT DE RÉTRACTATION</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 13 - DROIT DE RÉTRACTATION</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">13.1 Champ d'application</h3>
@@ -504,13 +504,13 @@ export default function Conditions() {
 
             {/* Article 14 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 14 — REPORT DE L'ÉVÉNEMENT</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 14 - REPORT DE L'ÉVÉNEMENT</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Toute demande de report doit être écrite et préciser, si possible, plusieurs nouvelles dates. Le report n'est effectif qu'après accord écrit de Le Oui Parfait et confirmation de disponibilité des sous-traitants, fournisseurs ou prestataires directs concernés.
                 </p>
                 <p>
-                  Lorsque la nouvelle date est disponible, les sommes déjà acquises au titre du travail réalisé sont imputées sur la prestation reportée. Les coûts supplémentaires résultant du report — nouvelles réservations, hausse tarifaire, déplacement, stockage, personnel, reprise du planning, frais des sous-traitants ou prestataires directs — font l'objet d'un relevé et, si nécessaire, d'un avenant.
+                  Lorsque la nouvelle date est disponible, les sommes déjà acquises au titre du travail réalisé sont imputées sur la prestation reportée. Les coûts supplémentaires résultant du report - nouvelles réservations, hausse tarifaire, déplacement, stockage, personnel, reprise du planning, frais des sous-traitants ou prestataires directs - font l'objet d'un relevé et, si nécessaire, d'un avenant.
                 </p>
                 <p>
                   Si Le Oui Parfait ou un professionnel essentiel n'est pas disponible à la nouvelle date, les parties recherchent prioritairement un remplacement équivalent. Pour une prestation intégrée, Le Oui Parfait organise ce remplacement dans les conditions de l'article 16. Pour une prestation directe, le Client reste libre de contracter avec le remplaçant proposé. À défaut d'accord, la situation est traitée comme une annulation à l'initiative du Client, sauf force majeure au sens de l'article 17.
@@ -523,7 +523,7 @@ export default function Conditions() {
 
             {/* Article 15 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 15 — ANNULATION OU RÉSILIATION PAR LE CLIENT</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 15 - ANNULATION OU RÉSILIATION PAR LE CLIENT</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">15.1 Notification</h3>
@@ -568,7 +568,7 @@ export default function Conditions() {
 
             {/* Article 16 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 16 — DÉFAILLANCE, REMPLACEMENT OU ANNULATION CÔTÉ PROFESSIONNEL</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 16 - DÉFAILLANCE, REMPLACEMENT OU ANNULATION CÔTÉ PROFESSIONNEL</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">16.1 Empêchement d'un membre de l'équipe</h3>
@@ -593,7 +593,7 @@ export default function Conditions() {
 
             {/* Article 17 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 17 — FORCE MAJEURE ET CIRCONSTANCES EXCEPTIONNELLES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 17 - FORCE MAJEURE ET CIRCONSTANCES EXCEPTIONNELLES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Constitue un cas de force majeure un événement échappant au contrôle de la partie qui l'invoque, qui ne pouvait être raisonnablement prévu lors de la conclusion du contrat et dont les effets ne peuvent être évités par des mesures appropriées, empêchant l'exécution de son obligation.
@@ -615,7 +615,7 @@ export default function Conditions() {
 
             {/* Article 18 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 18 — CONDITIONS PARTICULIÈRES AUX ANIMATIONS ET EXPÉRIENCES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 18 - CONDITIONS PARTICULIÈRES AUX ANIMATIONS ET EXPÉRIENCES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Les animations et expériences sont soumises aux caractéristiques du devis : durée, plage horaire, capacité, lieu, accès, installation, besoins électriques, surface, météo, sonorisation, personnel, consommables, caution et démontage.
@@ -634,7 +634,7 @@ export default function Conditions() {
 
             {/* Article 19 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 19 — TRANSPORTS, NAVETTES ET CHAUFFEURS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 19 - TRANSPORTS, NAVETTES ET CHAUFFEURS</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Lorsqu'un transport, une navette ou un chauffeur est proposé dans le cadre de l'Événement, le devis ou le contrat du transporteur précise son identité, le véhicule, la capacité, les trajets, les horaires, les temps d'attente, les bagages, les sièges enfants, l'accessibilité et les conditions de retour. Sauf mention expresse d'une prestation propre autorisée et assurée, le Client contracte et règle directement le professionnel du transport.
@@ -650,7 +650,7 @@ export default function Conditions() {
 
             {/* Article 20 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 20 — ALCOOL, CHICHA, SÉCURITÉ ET MINEURS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 20 - ALCOOL, CHICHA, SÉCURITÉ ET MINEURS</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Les bars à thème, prestations alcoolisées et espaces chicha sont proposés uniquement lorsque la loi, le règlement du lieu, les assurances et les autorisations applicables le permettent.
@@ -668,7 +668,7 @@ export default function Conditions() {
 
             {/* Article 21 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 21 — VOYAGE DE NOCES ET PRESTATIONS TOURISTIQUES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 21 - VOYAGE DE NOCES ET PRESTATIONS TOURISTIQUES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Sauf mention d'une immatriculation tourisme et d'un contrat conforme au Code du tourisme, l'avantage ou prestation intitulé « organisation du voyage de noces » est limité à un service de conseil, d'inspiration, d'aide à la définition du budget et de mise en relation avec une agence de voyages ou des prestataires auprès desquels le Client réserve et paie directement.
@@ -684,7 +684,7 @@ export default function Conditions() {
 
             {/* Article 22 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 22 — PROPRIÉTÉ INTELLECTUELLE, LIVRABLES ET DROIT À L'IMAGE</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 22 - PROPRIÉTÉ INTELLECTUELLE, LIVRABLES ET DROIT À L'IMAGE</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">22.1 Créations et documents</h3>
@@ -715,7 +715,7 @@ export default function Conditions() {
 
             {/* Article 23 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 23 — DONNÉES PERSONNELLES ET CONFIDENTIALITÉ</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 23 - DONNÉES PERSONNELLES ET CONFIDENTIALITÉ</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Le Oui Parfait traite les données nécessaires à la gestion des demandes, devis, contrats, paiements, prestataires, application, communication, sécurité et obligations légales. Les finalités, bases juridiques, destinataires, durées de conservation, transferts éventuels et droits des personnes sont détaillés dans la politique de confidentialité accessible sur le site et dans l'application.
@@ -724,7 +724,7 @@ export default function Conditions() {
                   Le Client peut exercer ses droits d'accès, rectification, effacement, limitation, opposition et portabilité, lorsqu'ils sont applicables, à l'adresse contact@leouiparfait.com ou par courrier au siège. Il peut également introduire une réclamation auprès de la CNIL.
                 </p>
                 <p>
-                  Le Client s'engage à ne transmettre des données sensibles concernant ses invités — santé, allergies, religion, handicap ou régime alimentaire — que lorsqu'elles sont nécessaires, exactes et communiquées de manière sécurisée. Il informe les personnes concernées lorsque cela lui incombe.
+                  Le Client s'engage à ne transmettre des données sensibles concernant ses invités - santé, allergies, religion, handicap ou régime alimentaire - que lorsqu'elles sont nécessaires, exactes et communiquées de manière sécurisée. Il informe les personnes concernées lorsque cela lui incombe.
                 </p>
                 <p>
                   Chaque partie conserve confidentielles les informations non publiques reçues dans le cadre du projet. Cette obligation ne s'applique pas aux informations déjà publiques, légitimement connues, obtenues d'un tiers autorisé ou dont la communication est imposée par la loi.
@@ -737,7 +737,7 @@ export default function Conditions() {
 
             {/* Article 24 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 24 — RESPONSABILITÉ ET ASSURANCES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 24 - RESPONSABILITÉ ET ASSURANCES</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">24.1 Responsabilité</h3>
@@ -778,7 +778,7 @@ export default function Conditions() {
 
             {/* Article 25 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 25 — RÉCLAMATIONS ET MÉDIATION DE LA CONSOMMATION</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 25 - RÉCLAMATIONS ET MÉDIATION DE LA CONSOMMATION</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">25.1 Réclamation préalable</h3>
@@ -806,7 +806,7 @@ export default function Conditions() {
 
             {/* Article 26 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 26 — DROIT APPLICABLE ET JURIDICTIONS COMPÉTENTES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 26 - DROIT APPLICABLE ET JURIDICTIONS COMPÉTENTES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Les présentes CGV et le contrat sont soumis au droit français, sous réserve des règles impératives plus protectrices éventuellement applicables au Client résidant dans un autre État.
@@ -819,7 +819,7 @@ export default function Conditions() {
 
             {/* Article 27 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 27 — FORMATIONS ET CONTENUS PÉDAGOGIQUES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 27 - FORMATIONS ET CONTENUS PÉDAGOGIQUES</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Les présentes dispositions s'appliquent lorsque Le Oui Parfait, Le Oui Academy ou un canal identifié commercialise une formation, un atelier, un accompagnement pédagogique ou un contenu numérique et que Le Oui Parfait est le cocontractant.
@@ -847,7 +847,7 @@ export default function Conditions() {
 
             {/* Article 28 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 28 — MARQUES, PLATEFORMES ET FUTURS CANAUX</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 28 - MARQUES, PLATEFORMES ET FUTURS CANAUX</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Le Oui Parfait peut développer des marques, plateformes, applications, espaces professionnels, réseaux de partenaires ou services complémentaires. L'identité du vendeur et la nature de son rôle doivent être clairement indiquées avant chaque commande.
@@ -856,14 +856,14 @@ export default function Conditions() {
                   Lorsqu'une plateforme met seulement en relation le Client avec un professionnel tiers, des conditions spécifiques précisent l'identité du cocontractant, le circuit des paiements, la responsabilité, les avis, le classement et les modalités de réclamation. Lorsqu'une prestation est au contraire intégrée et vendue par Le Oui Parfait, celui-ci demeure le cocontractant du Client dans les conditions du devis.
                 </p>
                 <p>
-                  Lorsqu'une nouvelle activité est réglementée — voyage, transport, paiement, formation financée, alcool, billetterie ou autre — sa commercialisation est subordonnée à la mise en place des autorisations, garanties, assurances et conditions particulières requises.
+                  Lorsqu'une nouvelle activité est réglementée - voyage, transport, paiement, formation financée, alcool, billetterie ou autre - sa commercialisation est subordonnée à la mise en place des autorisations, garanties, assurances et conditions particulières requises.
                 </p>
               </div>
             </div>
 
             {/* Article 29 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 29 — DISPOSITIONS GÉNÉRALES</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ARTICLE 29 - DISPOSITIONS GÉNÉRALES</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <div>
                   <h3 className="font-medium text-gray-800 mb-2">29.1 Modification des CGV</h3>
@@ -900,7 +900,7 @@ export default function Conditions() {
 
             {/* Annexe 1 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 1 — PHASAGE ET CALCUL EN CAS D'ANNULATION</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 1 - PHASAGE ET CALCUL EN CAS D'ANNULATION</h2>
               <div className="text-gray-600 leading-relaxed space-y-4">
                 <p>
                   Cette annexe constitue le mécanisme par défaut lorsque le devis ne prévoit pas un phasage plus précis. Elle vise à rémunérer le travail réellement réalisé et à compenser raisonnablement la perte de la date, sans permettre une double facturation.
@@ -983,7 +983,7 @@ export default function Conditions() {
                     Formule : montant dû = prestations réalisées ou substantiellement engagées + dépenses et engagements externes non récupérables justifiés + pourcentage ci-dessus appliqué à la part non exécutée des honoraires de wedding planning et de coordination. Le total ne peut dépasser le prix contractuel restant dû, hors prestations supplémentaires déjà acceptées.
                   </p>
                   <p className="mt-2">
-                    <strong>Exemple</strong> — Honoraires de wedding planning : 4 000 €. Phases réalisées : 2 000 €. Annulation à J-120 : 25 % des 2 000 € non exécutés, soit 500 €. S'ajoutent uniquement les engagements externes justifiés et non récupérables liés aux prestations intégrées. Les contrats directs suivent les conditions des prestataires concernés.
+                    <strong>Exemple</strong> - Honoraires de wedding planning : 4 000 €. Phases réalisées : 2 000 €. Annulation à J-120 : 25 % des 2 000 € non exécutés, soit 500 €. S'ajoutent uniquement les engagements externes justifiés et non récupérables liés aux prestations intégrées. Les contrats directs suivent les conditions des prestataires concernés.
                   </p>
                 </div>
               </div>
@@ -991,13 +991,13 @@ export default function Conditions() {
 
             {/* Annexe 2 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 2 — FORMULAIRE TYPE DE RÉTRACTATION</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 2 - FORMULAIRE TYPE DE RÉTRACTATION</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   À compléter et à envoyer uniquement si vous souhaitez vous rétracter d'un contrat pour lequel le droit de rétractation est applicable.
                 </p>
                 <p>
-                  À l'attention de LE OUI PARFAIT, 25 rue de Ponthieu, 75008 Paris — contact@leouiparfait.com
+                  À l'attention de LE OUI PARFAIT, 25 rue de Ponthieu, 75008 Paris - contact@leouiparfait.com
                 </p>
                 <p>
                   Je vous notifie par la présente ma rétractation du contrat portant sur la prestation suivante :
@@ -1020,7 +1020,7 @@ export default function Conditions() {
 
             {/* Annexe 3 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 3 — DEMANDE DE COMMENCEMENT ANTICIPÉ</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 3 - DEMANDE DE COMMENCEMENT ANTICIPÉ</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   À utiliser lorsque le Client souhaite que Le Oui Parfait commence une prestation soumise au droit de rétractation avant l'expiration du délai de quatorze jours.
@@ -1045,7 +1045,7 @@ export default function Conditions() {
 
             {/* Annexe 4 */}
             <div>
-              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 4 — FICHE DE RÉPARTITION DES PRESTATIONS ET PAIEMENTS</h2>
+              <h2 className="text-2xl font-serif text-gray-800 mb-4">ANNEXE 4 - FICHE DE RÉPARTITION DES PRESTATIONS ET PAIEMENTS</h2>
               <div className="text-gray-600 leading-relaxed space-y-3">
                 <p>
                   Cette fiche peut être intégrée au devis ou remplacée par un tableau équivalent. Pour chaque poste, un seul modèle doit être retenu afin d'identifier clairement le cocontractant, l'émetteur de la facture et le destinataire du paiement.
@@ -1158,7 +1158,7 @@ export default function Conditions() {
                 >
                   <FileText className="w-8 h-8 text-[#88b7b5] flex-shrink-0" />
                   <div>
-                    <p className="font-medium text-gray-800">Annexe 2 — Formulaire type de rétractation (PDF)</p>
+                    <p className="font-medium text-gray-800">Annexe 2 - Formulaire type de rétractation (PDF)</p>
                     <p className="text-sm text-gray-500 flex items-center gap-1 mt-1">
                       <Download className="w-4 h-4" /> Télécharger le formulaire
                     </p>

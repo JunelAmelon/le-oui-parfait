@@ -22,7 +22,7 @@ export function PricingSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
 
-          {/* Offre Harmonie — 1er (le moins cher) */}
+          {/* Offre Harmonie - 1er (le moins cher) */}
           <AnimatedSection delay={0.1} direction="up">
           <Card className="group relative bg-gradient-to-b from-white to-white/70 p-10 shadow-[0_10px_30px_rgba(75,68,86,0.06)] border border-white/60 rounded-3xl flex flex-col h-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_18px_50px_rgba(75,68,86,0.12)]">
             <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#88b7b5]/70 to-transparent" />
@@ -100,7 +100,7 @@ export function PricingSection() {
           </Card>
           </AnimatedSection>
 
-          {/* Offre Signature — 2ème (POPULAIRE, au milieu) */}
+          {/* Offre Signature - 2ème (POPULAIRE, au milieu) */}
           <AnimatedSection delay={0.2} direction="up">
           <Card className="group relative bg-gradient-to-b from-white to-[#fbfafc] p-10 shadow-[0_10px_30px_rgba(75,68,86,0.06)] border border-[#88b7b5]/45 rounded-3xl flex flex-col h-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_18px_50px_rgba(75,68,86,0.12)]">
             <div className="absolute -inset-1 rounded-[28px] bg-[#88b7b5]/20 blur-2xl opacity-80 pointer-events-none" />
@@ -178,7 +178,7 @@ export function PricingSection() {
           </Card>
           </AnimatedSection>
 
-          {/* Offre Élégance — 3ème (1890€) */}
+          {/* Offre Élégance - 3ème (1890€) */}
           <AnimatedSection delay={0.3} direction="up">
           <Card className="group relative bg-gradient-to-b from-white to-white/70 p-10 shadow-[0_10px_30px_rgba(75,68,86,0.06)] border border-white/60 rounded-3xl flex flex-col h-full overflow-hidden transition-shadow duration-300 hover:shadow-[0_18px_50px_rgba(75,68,86,0.12)]">
             <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#88b7b5]/70 to-transparent" />

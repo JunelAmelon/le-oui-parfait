@@ -60,7 +60,7 @@ export default function PlanificationMariagePage() {
           breadcrumbLabel="Planification de Mariage"
         />
 
-        {/* Intro — Image 1 style */}
+        {/* Intro - Image 1 style */}
         <section className="py-12 bg-[#f4f1f7]">
           <div className="container mx-auto px-6 lg:px-12 max-w-6xl">
             <div className="grid grid-cols-1 lg:grid-cols-[2.603fr_2.5fr] gap-12 lg:gap-6 items-stretch">
@@ -135,7 +135,7 @@ export default function PlanificationMariagePage() {
 
         <TestimonialsSection />
 
-        {/* Other Services — Image 2 style */}
+        {/* Other Services - Image 2 style */}
         <section className="py-14 bg-[#f4f1f7]">
           <div className="container mx-auto px-6 max-w-6xl">
             <div className="text-center mb-12">

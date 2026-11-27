@@ -130,7 +130,7 @@ function OffersServicesCarousel(props: { offers: ServiceItem[] }) {
 export function ServicesSection() {
   const offers: ServiceItem[] = [
     {
-      title: 'Offre Signature — Mariage clé en main',
+      title: 'Offre Signature - Mariage clé en main',
       description:
         "Pour les couples qui souhaitent déléguer l'organisation de A à Z, avec une direction claire, un suivi rigoureux et une exécution fluide jusqu'au jour J.",
       features: [
@@ -141,11 +141,11 @@ export function ServicesSection() {
         'Coordination logistique complète du jour J',
       ],
       image: '/offre-signature.png',
-      alt: 'Offre Signature — Mariage clé en main',
+      alt: 'Offre Signature - Mariage clé en main',
       link: '/tarifs/offre-signature',
     },
     {
-      title: 'Offre Élégance — Organisation partielle',
+      title: 'Offre Élégance - Organisation partielle',
       description:
         "Pour les couples déjà lancés dans l'organisation, qui veulent être accompagnés sur des pôles clés (planning, prestataires, coordination) tout en gardant la main.",
       features: [
@@ -156,11 +156,11 @@ export function ServicesSection() {
         'Coordination sur 3 à 5 pôles de votre choix',
       ],
       image: '/offre-elegance.png',
-      alt: 'Offre Élégance — Organisation partielle',
+      alt: 'Offre Élégance - Organisation partielle',
       link: '/tarifs/offre-elegance',
     },
     {
-      title: 'Offre Harmonie — Coordination du Jour J',
+      title: 'Offre Harmonie - Coordination du Jour J',
       description:
         "Pour les couples ayant organisé leur mariage eux-mêmes, qui souhaitent profiter pleinement de leur journée en déléguant la gestion du jour J à nos équipes.",
       features: [
@@ -171,14 +171,14 @@ export function ServicesSection() {
         'Pilotage global & gestion des imprévus',
       ],
       image: '/offre-harmonie.png',
-      alt: 'Offre Harmonie — Coordination du jour J',
+      alt: 'Offre Harmonie - Coordination du jour J',
       link: '/tarifs/offre-harmonie',
     },
   ];
 
   const otherServices: ServiceItem[] = [
     {
-      title: "Le Oui Parfait Shooting Tour — L'EVJF / EVG nouvelle génération à Paris",
+      title: "Le Oui Parfait Shooting Tour - L'EVJF / EVG nouvelle génération à Paris",
       description:
         "Le Shooting Tour by Le Oui Parfait, c'est une journée ou demi-journée sur mesure, pensée pour offrir à la future mariée ou au futur marié une expérience unique à vivre entre proches.",
       features: ['Navette avec chauffeur ou berline de luxe', 'Shooting photo & vidéo (extérieur et/ou studio)', 'Mise en beauté & souvenirs inoubliables'],

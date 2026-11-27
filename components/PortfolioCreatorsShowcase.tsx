@@ -106,27 +106,27 @@ const romainPhotos: PhotoItem[] = [
   {
     id: 'romain-photo-1',
     src: '/portfolio-mariages/audrey-abdel.webp',
-    alt: 'Reportage photo de mariage — Audrey & Abdel — Romain — Le Oui Parfait — Photo 1',
+    alt: 'Reportage photo de mariage - Audrey & Abdel - Romain - Le Oui Parfait - Photo 1',
   },
   {
     id: 'romain-photo-2',
     src: '/portfolio-mariages/thomas-renia.webp',
-    alt: 'Reportage photo de mariage — Thomas & Rénia — Romain — Le Oui Parfait — Photo 2',
+    alt: 'Reportage photo de mariage - Thomas & Rénia - Romain - Le Oui Parfait - Photo 2',
   },
   {
     id: 'romain-photo-3',
     src: '/portfolio-mariages/david-charlotte.webp',
-    alt: 'Reportage photo de mariage — David & Charlotte — Romain — Le Oui Parfait — Photo 3',
+    alt: 'Reportage photo de mariage - David & Charlotte - Romain - Le Oui Parfait - Photo 3',
   },
   {
     id: 'romain-photo-4',
     src: '/portfolio-mariages/gwendolyn-jerome.webp',
-    alt: 'Reportage photo de mariage — Gwendolyn & Jérôme — Romain — Le Oui Parfait — Photo 4',
+    alt: 'Reportage photo de mariage - Gwendolyn & Jérôme - Romain - Le Oui Parfait - Photo 4',
   },
   {
     id: 'romain-photo-5',
     src: '/portfolio-mariages/justine-jerome.webp',
-    alt: 'Reportage photo de mariage — Justine & Jérôme — Romain — Le Oui Parfait — Photo 5',
+    alt: 'Reportage photo de mariage - Justine & Jérôme - Romain - Le Oui Parfait - Photo 5',
   },
 ];
 
@@ -134,52 +134,52 @@ const samPhotos: PhotoItem[] = [
   {
     id: 'sam-photo-1',
     src: '/sam%20realisation/realisation-sam-photo%20(12).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 1',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 1',
   },
   {
     id: 'sam-photo-2',
     src: '/sam%20realisation/realisation-sam-photo%20(2).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 2',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 2',
   },
   {
     id: 'sam-photo-3',
     src: '/sam%20realisation/realisation-sam-photo%20(11).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 3',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 3',
   },
   {
     id: 'sam-photo-4',
     src: '/sam%20realisation/realisation-sam-photo%20(4).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 4',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 4',
   },
   {
     id: 'sam-photo-5',
     src: '/sam%20realisation/realisation-sam-photo%20(5).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 5',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 5',
   },
   {
     id: 'sam-photo-6',
     src: '/sam%20realisation/realisation-sam-photo%20(6).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 6',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 6',
   },
   {
     id: 'sam-photo-7',
     src: '/sam%20realisation/realisation-sam-photo%20(7).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 7',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 7',
   },
   {
     id: 'sam-photo-8',
     src: '/sam%20realisation/realisation-sam-photo%20(15).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 8',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 8',
   },
   {
     id: 'sam-photo-9',
     src: '/sam%20realisation/realisation-sam-photo%20(9).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 9',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 9',
   },
     {
     id: 'sam-photo-10',
     src: '/sam%20realisation/realisation-sam-photo%20(16).jpg',
-    alt: 'Reportage photo de mariage — Sam — Le Oui Parfait — Photo 10',
+    alt: 'Reportage photo de mariage - Sam - Le Oui Parfait - Photo 10',
   },
 ];
 
@@ -213,7 +213,7 @@ function CreatorBlock(props: {
                     <button
                       type="button"
                       className="group w-full text-left"
-                      aria-label={`Film de mariage — ${v.title} — vidéaste Romain — Le Oui Parfait — Vidéo ${index + 1}`}
+                      aria-label={`Film de mariage - ${v.title} - vidéaste Romain - Le Oui Parfait - Vidéo ${index + 1}`}
                       onMouseEnter={() => setHoveredVideoId(v.id)}
                       onMouseLeave={() => setHoveredVideoId(null)}
                     >
@@ -314,10 +314,10 @@ export function PortfolioCreatorsShowcase() {
             <div className="lg:col-span-6">
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { src: '/mariage-moment.jpg', alt: 'Portfolio — image 1' },
-                  { src: '/mariage-r%C3%A9alis%C3%A9s%20(3).jpg', alt: 'Portfolio — image 2' },
-                  { src: '/mariage%20moment.jpg', alt: 'Portfolio — image 3' },
-                  { src: '/photoboot-mirror-rendu%20(1).JPG', alt: 'Portfolio — image 4' },
+                  { src: '/mariage-moment.jpg', alt: 'Portfolio - image 1' },
+                  { src: '/mariage-r%C3%A9alis%C3%A9s%20(3).jpg', alt: 'Portfolio - image 2' },
+                  { src: '/mariage%20moment.jpg', alt: 'Portfolio - image 3' },
+                  { src: '/photoboot-mirror-rendu%20(1).JPG', alt: 'Portfolio - image 4' },
                  
                 ].map((img, i) => (
                   <div key={i} className="relative aspect-[4/5] overflow-hidden bg-white shadow-[0_18px_45px_rgba(25,20,33,0.10)]">
@@ -332,7 +332,7 @@ export function PortfolioCreatorsShowcase() {
 
       <CreatorBlock
         eyebrow="Réalisations"
-        title="Romain — Vidéaste"
+        title="Romain - Vidéaste"
         subtitle="Films de mariage au rendu naturel et élégant : captation des moments forts (préparatifs, cérémonie, réception), montage rythmé et storytelling discret, avec une attention particulière à la lumière et aux émotions."
         videos={romainVideos}
         photos={romainPhotos}
@@ -340,7 +340,7 @@ export function PortfolioCreatorsShowcase() {
 
       <CreatorBlock
         eyebrow="Réalisations"
-        title="Sam — Reportage photo"
+        title="Sam - Reportage photo"
         subtitle="Reportage photo axé sur l’authenticité : prises de vue sur le vif, portraits, détails, et couverture complète de la journée pour raconter votre événement avec simplicité et sincérité."
         videos={samPhotoOnlyVideos}
         photos={samPhotos}

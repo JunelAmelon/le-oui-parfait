@@ -8,14 +8,14 @@ import { Play } from 'lucide-react';
 const videos = [
   {
     id: 1,
-    title: 'Film de Mariage — Cinématique',
+    title: 'Film de Mariage - Cinématique',
     description: 'Une narration élégante, un montage rythmé et une colorimétrie premium.',
     src: 'https://www.w3schools.com/html/mov_bbb.mp4',
     poster: '/wedding (5).jpg',
   },
   {
     id: 2,
-    title: 'Highlights — Émotions',
+    title: 'Highlights - Émotions',
     description: 'Les moments forts capturés avec discrétion et intention.',
     src: 'https://www.w3schools.com/html/movie.mp4',
     poster: '/wedding (6).jpg',

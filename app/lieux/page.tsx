@@ -47,9 +47,9 @@ const lieux: Lieu[] = [
     ctaHref: '/contact',
     ctaLabel: 'RÉSERVER CE LIEU',
     images: [
-      { src: '/domaine-olivier/domaine-les-oliviers (1).jpeg', alt: 'Domaine Les Oliviers — extérieur' },
-      { src: '/domaine-olivier/domaine-les-oliviers (2).jpeg', alt: 'Domaine Les Oliviers — réception' },
-      { src: '/domaine-olivier/domaine-les-oliviers (3).png', alt: 'Domaine Les Oliviers — réception' },
+      { src: '/domaine-olivier/domaine-les-oliviers (1).jpeg', alt: 'Domaine Les Oliviers - extérieur' },
+      { src: '/domaine-olivier/domaine-les-oliviers (2).jpeg', alt: 'Domaine Les Oliviers - réception' },
+      { src: '/domaine-olivier/domaine-les-oliviers (3).png', alt: 'Domaine Les Oliviers - réception' },
     ],
     layout: 'image-left',
   },
@@ -69,23 +69,23 @@ const lieux: Lieu[] = [
 
       {
         src: '/azur/azur (1).png',
-        alt: 'Azure Beach Resort — plage',
+        alt: 'Azure Beach Resort - plage',
       },
       {
         src: '/azur/azur (3).png',
-        alt: 'Azure Beach Resort — cérémonie',
+        alt: 'Azure Beach Resort - cérémonie',
       },
             {
         src: '/azur/azur (1).jpg',
-        alt: 'Azure Beach Resort — cérémonie',
+        alt: 'Azure Beach Resort - cérémonie',
       },
             {
         src: '/azur/azur (2).jpg',
-        alt: 'Azure Beach Resort — cérémonie',
+        alt: 'Azure Beach Resort - cérémonie',
       },
             {
         src: '/azur/azur (3).jpg',
-        alt: 'Azure Beach Resort — cérémonie',
+        alt: 'Azure Beach Resort - cérémonie',
       },
     ],
     layout: 'image-right',
@@ -103,16 +103,16 @@ const lieux: Lieu[] = [
     ctaHref: '/contact',
     ctaLabel: 'RÉSERVER CE LIEU',
     images: [
-      { src: '/ferme-du-couvent/ferme du couvent (1).png', alt: 'La Ferme du Couvent — extérieur' },
-      { src: '/ferme-du-couvent/ferme du couvent (2).png', alt: 'La Ferme du Couvent — réception' },
-      { src: '/ferme-du-couvent/ferme du couvent (3).png', alt: 'La Ferme du Couvent — détail' },
-      { src: '/ferme-du-couvent/ferme du couvent (4).png', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (5).png', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (6).png', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (7).png', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (8).png', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (1).jpeg', alt: 'La Ferme du Couvent — panorama' },
-      { src: '/ferme-du-couvent/ferme du couvent (3).jpg', alt: 'La Ferme du Couvent — panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (1).png', alt: 'La Ferme du Couvent - extérieur' },
+      { src: '/ferme-du-couvent/ferme du couvent (2).png', alt: 'La Ferme du Couvent - réception' },
+      { src: '/ferme-du-couvent/ferme du couvent (3).png', alt: 'La Ferme du Couvent - détail' },
+      { src: '/ferme-du-couvent/ferme du couvent (4).png', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (5).png', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (6).png', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (7).png', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (8).png', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (1).jpeg', alt: 'La Ferme du Couvent - panorama' },
+      { src: '/ferme-du-couvent/ferme du couvent (3).jpg', alt: 'La Ferme du Couvent - panorama' },
 
 
     ],

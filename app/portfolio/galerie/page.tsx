@@ -23,62 +23,62 @@ export const metadata: Metadata = {
 const galleryItems = [
   {
     id: 1,
-    title: 'Shooting éditorial — Studio',
+    title: 'Shooting éditorial - Studio',
     image: 'https://images.pexels.com/photos/265856/pexels-photo-265856.jpeg',
   },
   {
     id: 2,
-    title: 'Portraits — Lumière naturelle',
+    title: 'Portraits - Lumière naturelle',
     image: 'https://images.pexels.com/photos/2959192/pexels-photo-2959192.jpeg',
   },
   {
     id: 3,
-    title: 'Détails — Accessoires',
+    title: 'Détails - Accessoires',
     image: 'https://images.pexels.com/photos/3014856/pexels-photo-3014856.jpeg',
   },
   {
     id: 4,
-    title: 'Cérémonie — Émotion',
+    title: 'Cérémonie - Émotion',
     image: 'https://images.pexels.com/photos/3171762/pexels-photo-3171762.jpeg',
   },
   {
     id: 5,
-    title: 'Réception — Ambiance',
+    title: 'Réception - Ambiance',
     image: 'https://images.pexels.com/photos/2306281/pexels-photo-2306281.jpeg',
   },
   {
     id: 6,
-    title: 'Collaboration — Artistique',
+    title: 'Collaboration - Artistique',
     image: 'https://images.pexels.com/photos/949587/pexels-photo-949587.jpeg',
   },
   {
     id: 7,
-    title: 'Portraits — Noir & blanc',
+    title: 'Portraits - Noir & blanc',
     image: 'https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg',
   },
   {
     id: 8,
-    title: 'Shooting — Lifestyle',
+    title: 'Shooting - Lifestyle',
     image: 'https://images.pexels.com/photos/1858175/pexels-photo-1858175.jpeg',
   },
   {
     id: 9,
-    title: 'Éditorial — Composition',
+    title: 'Éditorial - Composition',
     image: 'https://images.pexels.com/photos/1483921/pexels-photo-1483921.jpeg',
   },
   {
     id: 10,
-    title: 'Collaboration — Créative',
+    title: 'Collaboration - Créative',
     image: 'https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg',
   },
   {
     id: 11,
-    title: 'Shooting — Outdoor',
+    title: 'Shooting - Outdoor',
     image: 'https://images.pexels.com/photos/1485731/pexels-photo-1485731.jpeg',
   },
   {
     id: 12,
-    title: 'Portrait — Fashion',
+    title: 'Portrait - Fashion',
     image: 'https://images.pexels.com/photos/1926769/pexels-photo-1926769.jpeg',
   },
 ];
@@ -90,7 +90,7 @@ export default function GaleriePortfolioPage() {
       <main>
         <HeroPage
           title="Galerie"
-          subtitle="Découvrez nos projets créatifs et professionnels — shootings photos, portraits et collaborations artistiques"
+          subtitle="Découvrez nos projets créatifs et professionnels - shootings photos, portraits et collaborations artistiques"
           backgroundImage="wedding (6).jpg"
         />
 

@@ -160,7 +160,7 @@ export function PlanningSection() {
         </form>
       </div>
 
-      {/* IMAGE — DÉBORDE SUR LE FORMULAIRE */}
+      {/* IMAGE - DÉBORDE SUR LE FORMULAIRE */}
       <div className="hidden lg:block relative w-[50%]">
         <img
           src="https://images.pexels.com/photos/3014856/pexels-photo-3014856.jpeg"

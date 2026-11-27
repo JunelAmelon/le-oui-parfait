@@ -139,7 +139,7 @@ export default function AnimationPage() {
               </div>
             </div>
 
-            {/* Oui Oui Kids — carte hero avec vidéo */}
+            {/* Oui Oui Kids - carte hero avec vidéo */}
             <Link
               href="/animation/oui-oui-kids"
               className="group relative block w-full mb-10 overflow-hidden shadow-[0_18px_55px_rgba(25,20,33,0.18)]"
@@ -156,7 +156,7 @@ export default function AnimationPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/30" />
 
-                {/* Badge — Du cocktail jusqu'au soir */}
+                {/* Badge - Du cocktail jusqu'au soir */}
                 <div className="absolute left-4 top-4 sm:left-5 sm:top-5 z-10 max-w-[calc(100%-2rem)]">
                   <span className="inline-flex items-center gap-2 rounded-full bg-white/10 text-white ring-1 ring-white/20 backdrop-blur-sm px-3 py-1.5 sm:px-4 sm:py-2 text-[9px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.24em] whitespace-nowrap">
                     Du cocktail jusqu'au soir
@@ -264,7 +264,7 @@ export default function AnimationPage() {
 
                     <div className="mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-6 min-w-0">
                       <div className="text-white/70 text-[11px] uppercase tracking-[0.22em] break-words whitespace-normal [hyphens:auto]">
-                        Réponse rapide — devis personnalisé
+                        Réponse rapide - devis personnalisé
                       </div>
                       <Button className="w-full sm:w-auto uppercase tracking-[0.15em] text-[11px] bg-[#88b7b5] text-white hover:bg-[#6a9a98] rounded-full px-10 py-7 font-medium transition-all shadow-lg hover:shadow-xl whitespace-nowrap">
                         Nous contacter

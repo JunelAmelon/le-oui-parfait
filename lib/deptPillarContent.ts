@@ -56,13 +56,13 @@ const Q_TIMING = 'Combien de temps avant notre mariage devons-nous contacter une
 
 const CONTENT: Record<string, DeptPillarContent> = {
 
-  /* ============================================================ 91 — ESSONNE */
+  /* ============================================================ 91 - ESSONNE */
   '91-essonne': {
     heroTitle: 'Wedding Planner en Essonne (91)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure en Essonne',
     eyebrow: 'Essonne • Île-de-France',
-    imageAlt: 'Mariage en Essonne — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — Essonne (91)',
+    imageAlt: 'Mariage en Essonne - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - Essonne (91)',
     introKicker: 'Wedding Planner Essonne (91)',
     introTitle: 'Votre Wedding Planner en Essonne, basée à Ris-Orangis',
     intro: [
@@ -98,7 +98,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
         title: 'Des prestataires sélectionnés selon votre mariage',
         text: [
           'Trouver un prestataire disponible est relativement simple. Trouver le bon prestataire pour votre projet, votre budget et votre univers demande davantage de travail.',
-          'Photographe, vidéaste, DJ, décoration, fleuriste, animations, cérémonie, beauté, transport : les recherches sont réalisées en fonction de votre projet et de la formule choisie. Vous restez décisionnaires — nous sommes là pour vous conseiller, comparer les propositions et faciliter votre choix.',
+          'Photographe, vidéaste, DJ, décoration, fleuriste, animations, cérémonie, beauté, transport : les recherches sont réalisées en fonction de votre projet et de la formule choisie. Vous restez décisionnaires - nous sommes là pour vous conseiller, comparer les propositions et faciliter votre choix.',
         ],
       },
       {
@@ -118,7 +118,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     realisationsTitle: 'Nos réalisations en Essonne et en Île-de-France',
     realisations: [
-      { src: IMG.a, caption: 'Organisation et coordination d’un mariage en Essonne — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination d’un mariage en Essonne - Le Oui Parfait' },
       { src: IMG.b, caption: 'Scénographie d’un mariage en Île-de-France' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 91' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Essonne' },
@@ -131,7 +131,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     ctaText:
       'Vous préparez votre mariage en Essonne et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons ensemble un premier point sur votre projet, votre date, votre lieu et le nombre d’invités prévu.',
-    faqTitle: 'FAQ — Wedding Planner Essonne',
+    faqTitle: 'FAQ - Wedding Planner Essonne',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner en Essonne ?',
@@ -165,18 +165,18 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Essonne',
   },
 
-  /* ============================================================ 75 — PARIS */
+  /* ============================================================ 75 - PARIS */
   '75-paris': {
     heroTitle: 'Wedding Planner à Paris (75)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure à Paris',
     eyebrow: 'Paris • Île-de-France',
-    imageAlt: 'Mariage à Paris — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages organisés à Paris',
+    imageAlt: 'Mariage à Paris - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages organisés à Paris',
     introKicker: 'Wedding Planner Paris (75)',
     introTitle: 'Votre Wedding Planner pour un mariage à Paris',
     intro: [
-      'Hôtel particulier, rooftop avec vue sur les toits, péniche, salle atypique ou lieu patrimonial : Paris offre une variété de décors immense pour un mariage — et tout autant de contraintes très spécifiques. L’équipe du Oui Parfait accompagne les futurs mariés dans l’organisation de leur mariage dans la capitale et dans toute l’Île-de-France.',
-      'De la première réflexion jusqu’au Jour J, nous vous aidons à structurer votre projet, comparer les lieux, sélectionner les prestataires, maîtriser votre budget et coordonner chaque étape — y compris la logistique propre aux mariages parisiens : accès, livraisons, horaires et installation.',
+      'Hôtel particulier, rooftop avec vue sur les toits, péniche, salle atypique ou lieu patrimonial : Paris offre une variété de décors immense pour un mariage - et tout autant de contraintes très spécifiques. L’équipe du Oui Parfait accompagne les futurs mariés dans l’organisation de leur mariage dans la capitale et dans toute l’Île-de-France.',
+      'De la première réflexion jusqu’au Jour J, nous vous aidons à structurer votre projet, comparer les lieux, sélectionner les prestataires, maîtriser votre budget et coordonner chaque étape - y compris la logistique propre aux mariages parisiens : accès, livraisons, horaires et installation.',
       'Organiser un mariage à Paris demande de l’anticipation : les beaux lieux se réservent tôt et les créneaux de montage sont souvent serrés. Nous commençons par comprendre votre histoire, vos priorités et vos envies pour construire avec vous un projet cohérent, réalisable et fidèle à votre vision.',
     ],
     offersIntro: 'Mariage intimiste dans une cour cachée ou grande réception parisienne : trois niveaux d’accompagnement selon l’avancement de votre projet.',
@@ -187,7 +187,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     towns: ['Paris 1er', 'Paris 4e', 'Paris 7e', 'Paris 8e', 'Paris 11e', 'Paris 14e', 'Paris 15e', 'Paris 16e', 'Paris 17e', 'Paris 18e', 'Paris 19e', 'Paris 20e'],
     territoryAfter: [
       'Nous accompagnons également les couples parisiens dont la réception se déroule hors de Paris : domaine en Seine-et-Marne, propriété dans les Yvelines ou mariage en province.',
-      'Cette double connaissance — lieux parisiens et prestataires franciliens — nous permet de construire une organisation adaptée aux contraintes de la capitale comme aux envies d’ailleurs.',
+      'Cette double connaissance - lieux parisiens et prestataires franciliens - nous permet de construire une organisation adaptée aux contraintes de la capitale comme aux envies d’ailleurs.',
     ],
     sidebarTitle: 'Wedding planner dans les autres départements',
     sidebarLinks: [],
@@ -202,7 +202,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       {
         title: 'Des prestataires choisis pour votre projet, pas au hasard',
         text: [
-          'Paris concentre énormément de professionnels du mariage — c’est une chance, mais le choix devient vite épuisant. Comparer un photographe, un traiteur ou un DJ ne se résume pas à lire un tarif affiché.',
+          'Paris concentre énormément de professionnels du mariage - c’est une chance, mais le choix devient vite épuisant. Comparer un photographe, un traiteur ou un DJ ne se résume pas à lire un tarif affiché.',
           'Nous vous proposons des prestataires adaptés à votre lieu, votre budget et votre univers : fleuriste, vidéaste, musiciens, décoration, beauté, transport. Vous restez décisionnaires ; nous préparons le comparatif et vous conseillons.',
         ],
       },
@@ -210,7 +210,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
         title: 'Un fil conducteur clair jusqu’au Jour J',
         text: [
           'Au fil des mois, nous structurons les étapes de votre organisation : vous savez toujours ce qui est validé, ce qui reste à trancher et quelles sont les prochaines échéances.',
-          'À l’approche du jour J, la coordination devient centrale : confirmation des intervenants, horaires précis, installation, déroulé détaillé et articulation entre les différents lieux — cérémonie, vin d’honneur, réception.',
+          'À l’approche du jour J, la coordination devient centrale : confirmation des intervenants, horaires précis, installation, déroulé détaillé et articulation entre les différents lieux - cérémonie, vin d’honneur, réception.',
         ],
       },
       {
@@ -224,19 +224,19 @@ const CONTENT: Record<string, DeptPillarContent> = {
     realisationsTitle: 'Nos réalisations à Paris et en Île-de-France',
     realisations: [
       { src: IMG.b, caption: 'Scénographie d’un mariage en Île-de-France' },
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage à Paris' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Île-de-France' },
     ],
     whyTitle: 'Pourquoi faire appel à une Wedding Planner à Paris ?',
     whyText: [
-      'À Paris, l’offre est abondante — presque trop. Une Wedding Planner vous aide à comparer objectivement des lieux, des traiteurs et des devis qui ne se lisent pas tous de la même façon.',
+      'À Paris, l’offre est abondante - presque trop. Une Wedding Planner vous aide à comparer objectivement des lieux, des traiteurs et des devis qui ne se lisent pas tous de la même façon.',
       'Elle vous fait aussi gagner un temps considérable : rendez-vous ciblés au lieu de visites en cascade, budget réparti entre les postes et calendrier d’organisation respecté.',
       'Faire appel à une Wedding Planner ne signifie pas perdre le contrôle de votre mariage : vous gardez les choix, nous les transformons en organisation.',
     ],
     ctaText:
       'Vous préparez votre mariage à Paris et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point ensemble sur votre projet, votre date, votre lieu et le nombre d’invités prévu.',
-    faqTitle: 'FAQ — Wedding Planner Paris',
+    faqTitle: 'FAQ - Wedding Planner Paris',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner à Paris ?',
@@ -267,13 +267,13 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Paris',
   },
 
-  /* ==================================================== 77 — SEINE-ET-MARNE */
+  /* ==================================================== 77 - SEINE-ET-MARNE */
   '77-seine-et-marne': {
     heroTitle: 'Wedding Planner en Seine-et-Marne (77)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure en Seine-et-Marne',
     eyebrow: 'Seine-et-Marne • Île-de-France',
-    imageAlt: 'Mariage en Seine-et-Marne — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages dans tout le 77',
+    imageAlt: 'Mariage en Seine-et-Marne - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages dans tout le 77',
     introKicker: 'Wedding Planner Seine-et-Marne (77)',
     introTitle: 'Votre Wedding Planner pour un mariage en Seine-et-Marne',
     intro: [
@@ -325,24 +325,24 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     realisationsTitle: 'Nos réalisations en Seine-et-Marne et en Île-de-France',
     realisations: [
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.b, caption: 'Scénographie d’un mariage en domaine en Île-de-France' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 77' },
       { src: IMG.d, caption: 'Organisation complète d’une réception champêtre' },
     ],
     whyTitle: 'Pourquoi faire appel à une Wedding Planner en Seine-et-Marne ?',
     whyText: [
-      'Un domaine magnifique peut cacher une logistique lourde : aucun traiteur imposé, aucun mobilier fourni, horaires de montage stricts. Une Wedding Planner transforme un beau lieu en une réception qui fonctionne — et vous évite les erreurs coûteuses.',
+      'Un domaine magnifique peut cacher une logistique lourde : aucun traiteur imposé, aucun mobilier fourni, horaires de montage stricts. Une Wedding Planner transforme un beau lieu en une réception qui fonctionne - et vous évite les erreurs coûteuses.',
       'Elle coordonne aussi ce que l’on ne voit pas : les déplacements entre les lieux, les horaires de chaque intervenant, la gestion des imprévus le jour J.',
       'Faire appel à une Wedding Planner ne signifie pas perdre la main sur votre mariage : vous gardez les décisions, nous portons l’organisation.',
     ],
     ctaText:
       'Vous préparez votre mariage en Seine-et-Marne et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point sur votre projet, votre date, votre lieu et le nombre d’invités.',
-    faqTitle: 'FAQ — Wedding Planner Seine-et-Marne',
+    faqTitle: 'FAQ - Wedding Planner Seine-et-Marne',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner en Seine-et-Marne ?',
-        a: 'Le tarif dépend du niveau d’accompagnement et de la complexité du mariage — un domaine nécessitant tout l’équipement demande plus de préparation. Chez Le Oui Parfait, la coordination Jour J avec Harmonie débute à 1 190 € et l’organisation complète avec Signature à partir de 3 500 €.',
+        a: 'Le tarif dépend du niveau d’accompagnement et de la complexité du mariage - un domaine nécessitant tout l’équipement demande plus de préparation. Chez Le Oui Parfait, la coordination Jour J avec Harmonie débute à 1 190 € et l’organisation complète avec Signature à partir de 3 500 €.',
         links: [{ label: 'Voir les tarifs', href: '/tarifs' }],
       },
       {
@@ -351,7 +351,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       },
       {
         q: Q_DIFF,
-        a: 'L’organisation complète couvre tout le projet sur plusieurs mois — recherche du domaine, prestataires, budget, logistique. La coordination Jour J reprend une organisation déjà faite pour en assurer le bon déroulement le jour du mariage.',
+        a: 'L’organisation complète couvre tout le projet sur plusieurs mois - recherche du domaine, prestataires, budget, logistique. La coordination Jour J reprend une organisation déjà faite pour en assurer le bon déroulement le jour du mariage.',
       },
       {
         q: Q_STARTED,
@@ -369,18 +369,18 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Seine-et-Marne',
   },
 
-  /* ======================================================== 78 — YVELINES */
+  /* ======================================================== 78 - YVELINES */
   '78-yvelines': {
     heroTitle: 'Wedding Planner dans les Yvelines (78)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure dans les Yvelines',
     eyebrow: 'Yvelines • Île-de-France',
-    imageAlt: 'Mariage dans les Yvelines — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages dans tout le 78',
+    imageAlt: 'Mariage dans les Yvelines - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages dans tout le 78',
     introKicker: 'Wedding Planner Yvelines (78)',
     introTitle: 'Votre Wedding Planner pour un mariage dans les Yvelines',
     intro: [
       'Orangeries, propriétés avec parc, domaines historiques et belles demeures de l’ouest parisien : les Yvelines sont une terre de mariages élégants. Depuis notre showroom de Ris-Orangis, l’équipe du Oui Parfait accompagne les futurs mariés dans l’organisation de leur journée dans tout le 78.',
-      'De la structuration du projet à la coordination du jour J, nous vous aidons à sélectionner les bons prestataires, maîtriser votre budget et construire une réception à la hauteur du lieu choisi — de Versailles à la vallée de Chevreuse.',
+      'De la structuration du projet à la coordination du jour J, nous vous aidons à sélectionner les bons prestataires, maîtriser votre budget et construire une réception à la hauteur du lieu choisi - de Versailles à la vallée de Chevreuse.',
       'Chaque projet commence par l’écoute : votre histoire, vos priorités, votre niveau de délégation souhaité. Nous construisons ensuite avec vous une organisation cohérente et réalisable, étape par étape.',
     ],
     offersIntro: 'Réception dans une grande propriété ou mariage intimiste : trois niveaux d’accompagnement selon l’avancement de votre projet.',
@@ -399,7 +399,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       {
         title: 'Un accompagnement construit autour de votre lieu',
         text: [
-          'Dans les Yvelines, le lieu donne souvent le ton du mariage : orangerie, château, propriété avec parc. Chacun impose ses règles — horaires, prestataires agréés, plan B en cas de pluie.',
+          'Dans les Yvelines, le lieu donne souvent le ton du mariage : orangerie, château, propriété avec parc. Chacun impose ses règles - horaires, prestataires agréés, plan B en cas de pluie.',
           'Nous partons de votre lieu pour construire une organisation cohérente : capacité réelle, logistique, budget réparti entre les postes et déroulé adapté aux espaces.',
         ],
       },
@@ -428,19 +428,19 @@ const CONTENT: Record<string, DeptPillarContent> = {
     realisationsTitle: 'Nos réalisations dans les Yvelines et en Île-de-France',
     realisations: [
       { src: IMG.b, caption: 'Scénographie d’un mariage élégant en Île-de-France' },
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 78' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Île-de-France' },
     ],
     whyTitle: 'Pourquoi faire appel à une Wedding Planner dans les Yvelines ?',
     whyText: [
-      'Les beaux lieux des Yvelines représentent souvent un budget important : une Wedding Planner vous aide à prioriser les postes de dépense et à éviter les mauvaises surprises contractuelles — horaires supplémentaires, prestataires imposés, cautions.',
+      'Les beaux lieux des Yvelines représentent souvent un budget important : une Wedding Planner vous aide à prioriser les postes de dépense et à éviter les mauvaises surprises contractuelles - horaires supplémentaires, prestataires imposés, cautions.',
       'Elle structure aussi tout ce que le lieu ne gère pas : coordination des prestataires, déroulé de la journée, gestion des imprévus.',
       'Faire appel à une Wedding Planner, ce n’est pas perdre la main : vous gardez les décisions, nous portons l’organisation.',
     ],
     ctaText:
       'Vous préparez votre mariage dans les Yvelines et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point sur votre projet, votre date et votre lieu.',
-    faqTitle: 'FAQ — Wedding Planner Yvelines',
+    faqTitle: 'FAQ - Wedding Planner Yvelines',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner dans les Yvelines ?',
@@ -471,19 +471,19 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Yvelines',
   },
 
-  /* =================================================== 92 — HAUTS-DE-SEINE */
+  /* =================================================== 92 - HAUTS-DE-SEINE */
   '92-hauts-de-seine': {
     heroTitle: 'Wedding Planner dans les Hauts-de-Seine (92)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure dans les Hauts-de-Seine',
     eyebrow: 'Hauts-de-Seine • Île-de-France',
-    imageAlt: 'Mariage dans les Hauts-de-Seine — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages dans tout le 92',
+    imageAlt: 'Mariage dans les Hauts-de-Seine - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages dans tout le 92',
     introKicker: 'Wedding Planner Hauts-de-Seine (92)',
     introTitle: 'Votre Wedding Planner pour un mariage dans les Hauts-de-Seine',
     intro: [
       'Rooftops avec vue, lieux contemporains, demeures en bord de Seine et espaces atypiques : les Hauts-de-Seine offrent des décors de mariage variés à quelques minutes de Paris. L’équipe du Oui Parfait accompagne les futurs mariés du 92, depuis son showroom de Ris-Orangis.',
       'De la première réflexion à la coordination du jour J, nous vous aidons à structurer votre projet : choix du lieu, sélection des prestataires, maîtrise du budget et construction d’un déroulé fluide pour vos invités.',
-      'Comme pour chaque mariage, nous commençons par comprendre votre histoire et vos priorités — puis nous construisons avec vous une organisation cohérente, réalisable et fidèle à vos envies.',
+      'Comme pour chaque mariage, nous commençons par comprendre votre histoire et vos priorités - puis nous construisons avec vous une organisation cohérente, réalisable et fidèle à vos envies.',
     ],
     offersIntro: 'Rooftop, espace contemporain ou belle demeure : trois niveaux d’accompagnement selon l’avancement de votre projet.',
     territoryTitle: 'Organisation de mariage dans tous les Hauts-de-Seine',
@@ -492,7 +492,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       'Nous intervenons dans tout le département, des villes de la première couronne aux communes en bord de Seine :',
     towns: ['Boulogne-Billancourt', 'Nanterre', 'Neuilly-sur-Seine', 'Courbevoie', 'Issy-les-Moulineaux', 'Levallois-Perret', 'Rueil-Malmaison', 'Colombes', 'Asnières-sur-Seine', 'Suresnes', 'Antony', 'Clamart', 'Clichy'],
     territoryAfter: [
-      'Vous habitez le 92 mais votre réception se déroule ailleurs — Paris, domaine en Seine-et-Marne, propriété en province ? Nous vous accompagnons où que soit le lieu.',
+      'Vous habitez le 92 mais votre réception se déroule ailleurs - Paris, domaine en Seine-et-Marne, propriété en province ? Nous vous accompagnons où que soit le lieu.',
       'Notre connaissance des prestataires franciliens nous permet de construire des équipes adaptées à chaque lieu et à chaque budget.',
     ],
     sidebarTitle: 'Wedding planner dans les autres départements',
@@ -501,7 +501,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       {
         title: 'Un accompagnement pensé pour les lieux du 92',
         text: [
-          'Rooftops, espaces événementiels, maisons avec jardin : chaque type de lieu des Hauts-de-Seine a ses propres contraintes — capacité, horaires, traiteur imposé ou libre choix des prestataires.',
+          'Rooftops, espaces événementiels, maisons avec jardin : chaque type de lieu des Hauts-de-Seine a ses propres contraintes - capacité, horaires, traiteur imposé ou libre choix des prestataires.',
           'Nous construisons l’organisation autour de ces spécificités : rétroplanning réaliste, budget réparti et déroulé adapté à vos espaces de cérémonie et de réception.',
         ],
       },
@@ -529,7 +529,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     realisationsTitle: 'Nos réalisations dans les Hauts-de-Seine et en Île-de-France',
     realisations: [
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.b, caption: 'Scénographie d’un mariage en Île-de-France' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 92' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Île-de-France' },
@@ -538,11 +538,11 @@ const CONTENT: Record<string, DeptPillarContent> = {
     whyText: [
       'Entre les lieux aux prestations très encadrées et ceux où tout est à organiser, comparer les options du 92 demande du temps. Une Wedding Planner vous aide à trancher avec une vision claire des coûts réels.',
       'Elle coordonne ensuite ce que personne d’autre ne pilote : le déroulé, les horaires de chaque intervenant et les imprévus du jour J.',
-      'Vous gardez toutes les décisions — nous transformons vos choix en une organisation qui tient la route.',
+      'Vous gardez toutes les décisions - nous transformons vos choix en une organisation qui tient la route.',
     ],
     ctaText:
       'Vous préparez votre mariage dans les Hauts-de-Seine et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point sur votre projet, votre date et votre lieu.',
-    faqTitle: 'FAQ — Wedding Planner Hauts-de-Seine',
+    faqTitle: 'FAQ - Wedding Planner Hauts-de-Seine',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner dans les Hauts-de-Seine ?',
@@ -563,7 +563,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       },
       {
         q: Q_TIMING,
-        a: 'Pour une organisation complète, le plus tôt est le mieux — surtout si le lieu n’est pas encore réservé. Pour une coordination Jour J, quelques mois d’anticipation suffisent selon la complexité.',
+        a: 'Pour une organisation complète, le plus tôt est le mieux - surtout si le lieu n’est pas encore réservé. Pour une coordination Jour J, quelques mois d’anticipation suffisent selon la complexité.',
       },
       {
         q: 'Organisez-vous des mariages hors des Hauts-de-Seine ?',
@@ -573,19 +573,19 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Hauts-de-Seine',
   },
 
-  /* ================================================= 93 — SEINE-SAINT-DENIS */
+  /* ================================================= 93 - SEINE-SAINT-DENIS */
   '93-seine-saint-denis': {
     heroTitle: 'Wedding Planner en Seine-Saint-Denis (93)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure en Seine-Saint-Denis',
     eyebrow: 'Seine-Saint-Denis • Île-de-France',
-    imageAlt: 'Mariage en Seine-Saint-Denis — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages dans tout le 93',
+    imageAlt: 'Mariage en Seine-Saint-Denis - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages dans tout le 93',
     introKicker: 'Wedding Planner Seine-Saint-Denis (93)',
     introTitle: 'Votre Wedding Planner pour un mariage en Seine-Saint-Denis',
     intro: [
       'La Seine-Saint-Denis réserve de belles surprises aux futurs mariés : grandes salles accessibles, lieux atypiques, espaces verts et lieux patrimoniaux, le tout à deux pas de Paris. L’équipe du Oui Parfait accompagne les couples du 93 dans l’organisation complète ou partielle de leur mariage.',
       'Mariage de grande famille, réception multiculturelle ou célébration intimiste : nous vous aidons à structurer le projet, sélectionner les prestataires adaptés, maîtriser le budget et coordonner chaque étape jusqu’au Jour J.',
-      'Notre approche commence toujours par l’écoute de votre histoire et de vos priorités, pour construire une organisation qui ressemble à votre mariage — pas à un autre.',
+      'Notre approche commence toujours par l’écoute de votre histoire et de vos priorités, pour construire une organisation qui ressemble à votre mariage - pas à un autre.',
     ],
     offersIntro: 'Grande réception de famille ou mariage intimiste : trois niveaux d’accompagnement selon l’avancement de votre projet.',
     territoryTitle: 'Organisation de mariage dans toute la Seine-Saint-Denis',
@@ -631,7 +631,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     realisationsTitle: 'Nos réalisations en Seine-Saint-Denis et en Île-de-France',
     realisations: [
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.b, caption: 'Scénographie d’un mariage en Île-de-France' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 93' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Île-de-France' },
@@ -644,7 +644,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     ctaText:
       'Vous préparez votre mariage en Seine-Saint-Denis et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point sur votre projet, votre date et votre lieu.',
-    faqTitle: 'FAQ — Wedding Planner Seine-Saint-Denis',
+    faqTitle: 'FAQ - Wedding Planner Seine-Saint-Denis',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner en Seine-Saint-Denis ?',
@@ -665,7 +665,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       },
       {
         q: Q_TIMING,
-        a: 'Pour une organisation complète, contactez-nous idéalement dès les premières réflexions — surtout pour les grandes réceptions. La coordination Jour J peut se prévoir quelques mois avant, selon disponibilité.',
+        a: 'Pour une organisation complète, contactez-nous idéalement dès les premières réflexions - surtout pour les grandes réceptions. La coordination Jour J peut se prévoir quelques mois avant, selon disponibilité.',
       },
       {
         q: 'Organisez-vous des mariages en dehors de Seine-Saint-Denis ?',
@@ -675,13 +675,13 @@ const CONTENT: Record<string, DeptPillarContent> = {
     areaServed: 'Seine-Saint-Denis',
   },
 
-  /* ===================================================== 94 — VAL-DE-MARNE */
+  /* ===================================================== 94 - VAL-DE-MARNE */
   '94-val-de-marne': {
     heroTitle: 'Wedding Planner dans le Val-de-Marne (94)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure dans le Val-de-Marne',
     eyebrow: 'Val-de-Marne • Île-de-France',
-    imageAlt: 'Mariage dans le Val-de-Marne — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — à quelques kilomètres du 94',
+    imageAlt: 'Mariage dans le Val-de-Marne - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - à quelques kilomètres du 94',
     introKicker: 'Wedding Planner Val-de-Marne (94)',
     introTitle: 'Votre Wedding Planner pour un mariage dans le Val-de-Marne',
     intro: [
@@ -706,7 +706,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
         title: 'Un accompagnement pensé pour les mariages conviviaux',
         text: [
           'Le 94 se prête particulièrement aux mariages chaleureux : réceptions en famille, maisons avec jardin, lieux au bord de l’eau. Ces ambiances demandent une organisation fluide plutôt que protocolaire.',
-          'Nous construisons avec vous un déroulé qui laisse respirer la journée — vin d’honneur généreux, transitions naturelles, timing réaliste — tout en gardant chaque prestataire au bon endroit au bon moment.',
+          'Nous construisons avec vous un déroulé qui laisse respirer la journée - vin d’honneur généreux, transitions naturelles, timing réaliste - tout en gardant chaque prestataire au bon endroit au bon moment.',
         ],
       },
       {
@@ -734,7 +734,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
     realisationsTitle: 'Nos réalisations dans le Val-de-Marne et en Île-de-France',
     realisations: [
       { src: IMG.b, caption: 'Scénographie d’un mariage en Île-de-France' },
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 94' },
       { src: IMG.d, caption: 'Organisation complète d’une réception en Île-de-France' },
     ],
@@ -745,8 +745,8 @@ const CONTENT: Record<string, DeptPillarContent> = {
       'Faire appel à une Wedding Planner ne signifie pas perdre le contrôle : vous gardez les décisions, nous portons l’organisation.',
     ],
     ctaText:
-      'Vous préparez votre mariage dans le Val-de-Marne et souhaitez savoir quelle formule correspond le mieux à votre situation ? Notre showroom de Ris-Orangis est à quelques kilomètres — faisons un premier point sur votre projet.',
-    faqTitle: 'FAQ — Wedding Planner Val-de-Marne',
+      'Vous préparez votre mariage dans le Val-de-Marne et souhaitez savoir quelle formule correspond le mieux à votre situation ? Notre showroom de Ris-Orangis est à quelques kilomètres - faisons un premier point sur votre projet.',
+    faqTitle: 'FAQ - Wedding Planner Val-de-Marne',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner dans le Val-de-Marne ?',
@@ -767,23 +767,23 @@ const CONTENT: Record<string, DeptPillarContent> = {
       },
       {
         q: Q_TIMING,
-        a: 'Pour une organisation complète, le plus tôt est le mieux — surtout si le lieu n’est pas encore choisi. Pour une coordination Jour J, quelques mois d’anticipation suffisent généralement.',
+        a: 'Pour une organisation complète, le plus tôt est le mieux - surtout si le lieu n’est pas encore choisi. Pour une coordination Jour J, quelques mois d’anticipation suffisent généralement.',
       },
       {
         q: 'Organisez-vous des mariages hors du Val-de-Marne ?',
-        a: 'Oui, dans toute l’Île-de-France — l’Essonne notamment, où se situe notre showroom — et ailleurs selon les projets.',
+        a: 'Oui, dans toute l’Île-de-France - l’Essonne notamment, où se situe notre showroom - et ailleurs selon les projets.',
       },
     ],
     areaServed: 'Val-de-Marne',
   },
 
-  /* ======================================================== 95 — VAL-D'OISE */
+  /* ======================================================== 95 - VAL-D'OISE */
   '95-val-d-oise': {
     heroTitle: 'Wedding Planner dans le Val-d’Oise (95)',
     heroSubtitle: 'Organisation et coordination de mariage sur mesure dans le Val-d’Oise',
     eyebrow: 'Val-d’Oise • Île-de-France',
-    imageAlt: 'Mariage dans le Val-d’Oise — Le Oui Parfait',
-    badge: 'Showroom à Ris-Orangis — mariages dans tout le 95',
+    imageAlt: 'Mariage dans le Val-d’Oise - Le Oui Parfait',
+    badge: 'Showroom à Ris-Orangis - mariages dans tout le 95',
     introKicker: 'Wedding Planner Val-d’Oise (95)',
     introTitle: 'Votre Wedding Planner pour un mariage dans le Val-d’Oise',
     intro: [
@@ -807,7 +807,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       {
         title: 'Un accompagnement pensé pour les mariages au vert',
         text: [
-          'Propriétés avec parc, fermes rénovées, manoirs du Vexin : ces lieux pleins de charme demandent une organisation construite de toutes pièces — traiteur, mobilier, plan B météo, éclairage extérieur.',
+          'Propriétés avec parc, fermes rénovées, manoirs du Vexin : ces lieux pleins de charme demandent une organisation construite de toutes pièces - traiteur, mobilier, plan B météo, éclairage extérieur.',
           'Nous anticipons chaque aspect technique pour que le cadre magnifique devienne une réception qui fonctionne, du vin d’honneur au dernier dance.',
         ],
       },
@@ -835,20 +835,20 @@ const CONTENT: Record<string, DeptPillarContent> = {
     ],
     realisationsTitle: 'Nos réalisations dans le Val-d’Oise et en Île-de-France',
     realisations: [
-      { src: IMG.a, caption: 'Organisation et coordination de mariage — Le Oui Parfait' },
+      { src: IMG.a, caption: 'Organisation et coordination de mariage - Le Oui Parfait' },
       { src: IMG.b, caption: 'Scénographie d’un mariage champêtre en Île-de-France' },
       { src: IMG.c, caption: 'Coordination Jour J d’un mariage dans le 95' },
       { src: IMG.d, caption: 'Organisation complète d’une réception au vert' },
     ],
     whyTitle: 'Pourquoi faire appel à une Wedding Planner dans le Val-d’Oise ?',
     whyText: [
-      'Les beaux lieux du 95 sont souvent éloignés et peu équipés : une Wedding Planner transforme le charme du lieu en organisation réelle — prestataires, logistique, plan B, déroulé.',
+      'Les beaux lieux du 95 sont souvent éloignés et peu équipés : une Wedding Planner transforme le charme du lieu en organisation réelle - prestataires, logistique, plan B, déroulé.',
       'Elle vous fait aussi gagner un temps précieux : devis comparés, rendez-vous ciblés, budget réparti entre les postes plutôt que dépenses au coup par coup.',
       'Vous gardez toutes les décisions ; nous portons l’organisation pour que vous viviez pleinement votre journée.',
     ],
     ctaText:
       'Vous préparez votre mariage dans le Val-d’Oise et souhaitez savoir quelle formule correspond le mieux à votre situation ? Faisons un premier point sur votre projet, votre date et votre lieu.',
-    faqTitle: 'FAQ — Wedding Planner Val-d’Oise',
+    faqTitle: 'FAQ - Wedding Planner Val-d’Oise',
     faq: [
       {
         q: 'Combien coûte une Wedding Planner dans le Val-d’Oise ?',
@@ -869,7 +869,7 @@ const CONTENT: Record<string, DeptPillarContent> = {
       },
       {
         q: Q_TIMING,
-        a: 'Pour une organisation complète, contactez-nous dès les premières réflexions — les lieux champêtres partent tôt. Pour une coordination Jour J, quelques mois d’anticipation suffisent selon la complexité.',
+        a: 'Pour une organisation complète, contactez-nous dès les premières réflexions - les lieux champêtres partent tôt. Pour une coordination Jour J, quelques mois d’anticipation suffisent selon la complexité.',
       },
       {
         q: 'Organisez-vous des mariages hors du Val-d’Oise ?',

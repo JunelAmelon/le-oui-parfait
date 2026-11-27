@@ -45,7 +45,7 @@ export async function POST(req: Request) {
     await transporter.sendMail({
       from: `Le Oui Parfait <${gmailUser}>`,
       to,
-      subject: `Nouvel abonnement newsletter — ${email}`,
+      subject: `Nouvel abonnement newsletter - ${email}`,
       replyTo: email,
       html: `<!doctype html>
 <html lang="fr">

@@ -21,10 +21,10 @@ function buildEmailTemplate(params: {
 }) {
   const fullName = escapeHtml(params.fullName);
   const email = escapeHtml(params.email);
-  const phone = params.phone ? escapeHtml(params.phone) : '—';
-  const subject = params.subject ? escapeHtml(params.subject) : '—';
-  const date = params.date ? escapeHtml(params.date) : '—';
-  const eventType = params.eventType ? escapeHtml(params.eventType) : '—';
+  const phone = params.phone ? escapeHtml(params.phone) : '-';
+  const subject = params.subject ? escapeHtml(params.subject) : '-';
+  const date = params.date ? escapeHtml(params.date) : '-';
+  const eventType = params.eventType ? escapeHtml(params.eventType) : '-';
   const message = escapeHtml(params.message).replaceAll('\n', '<br/>');
 
   return `<!doctype html>
@@ -32,7 +32,7 @@ function buildEmailTemplate(params: {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Nouveau message — Le Oui Parfait</title>
+    <title>Nouveau message - Le Oui Parfait</title>
   </head>
   <body style="margin:0;padding:0;background:#f4f1f7;font-family:Arial,Helvetica,sans-serif;color:#2b2b2b;">
     <table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="background:#f4f1f7;padding:28px 16px;">
@@ -113,7 +113,7 @@ function buildEmailTemplate(params: {
             <tr>
               <td style="padding:16px 22px;border-top:1px solid #eee;background:#ffffff;">
                 <div style="font-size:12px;color:#8d8d8d;">
-                  Le Oui Parfait — Formulaire de contact
+                  Le Oui Parfait - Formulaire de contact
                 </div>
               </td>
             </tr>
@@ -193,7 +193,7 @@ export async function POST(req: Request) {
     await transporter.sendMail({
       from: `Le Oui Parfait <${gmailUser}>`,
       to,
-      subject: `Nouveau message — ${subject || fullName}`,
+      subject: `Nouveau message - ${subject || fullName}`,
       replyTo: email,
       html,
       attachments: [

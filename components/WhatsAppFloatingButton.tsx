@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { X } from 'lucide-react';
+import { ChevronUp, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 const phoneNumber = '33687217118';
@@ -72,7 +72,7 @@ export function WhatsAppFloatingButton() {
   return (
     <div className="fixed bottom-4 right-4 z-50">
       <div className="group relative flex items-end justify-end rounded-2xl">
-        <span className="sr-only">Vérifier ma date de mariage — Réponse en moins de 30 min</span>
+        <span className="sr-only">Vérifier ma date de mariage - Réponse en moins de 30 min</span>
 
         {!isBubbleHidden && isBubbleReadyToShow ? (
           <div className="absolute bottom-[72px] right-0 w-[290px] sm:w-[320px]">
@@ -122,7 +122,7 @@ export function WhatsAppFloatingButton() {
             className="mr-2 hidden h-10 w-10 items-center justify-center rounded-2xl bg-white shadow-lg shadow-black/10 ring-1 ring-black/10 hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]/40 sm:inline-flex"
             title="Afficher l'infobulle"
           >
-            <span className="text-sm font-semibold text-[#111827]">i</span>
+            <ChevronUp className="h-5 w-5 text-[#111827]" />
           </button>
         ) : null}
 

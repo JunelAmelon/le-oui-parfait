@@ -212,7 +212,7 @@ export default function WeddingPlannerEssonneTarifsPage() {
         </p>
         <p>
           <strong>Le nombre de professionnels impliqués</strong> joue également un rôle : traiteur, DJ, photographe, vidéaste,
-          fleuriste, décorateur, animations, officiant, artistes, transport, hébergement — plus les intervenants sont nombreux,
+          fleuriste, décorateur, animations, officiant, artistes, transport, hébergement - plus les intervenants sont nombreux,
           plus le travail de coordination devient important.
         </p>
         <p>

@@ -1,129 +1,222 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type { ReactNode } from 'react';
-import { Star } from 'lucide-react';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { HeroPage } from '@/components/HeroPage';
+import { Button } from '@/components/ui/button';
+import { recentPosts, relatedPosts } from '@/lib/blog-posts';
 
 const phoneNumber = '33687217118';
-const message =
-  'Bonjour 👋\nJe souhaite organiser mon mariage et vérifier votre disponibilité.\nDate :\nLieu :\nBudget approximatif :\n';
-const whatsappHref = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+const ctaMessage =
+  'Bonjour Kathy, je souhaite être conseillé(e) sur la formule la plus adaptée (jour J / partielle / complète). Pouvez-vous vérifier la disponibilité de ma date ?';
+const ctaWaHref = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(ctaMessage)}`;
+
+function ArticleCtaCard(): ReactNode {
+  return (
+    <div className="relative overflow-hidden rounded-2xl border border-gray-200">
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: "url('/animation-background.jpg')" }}
+      />
+      <div className="absolute inset-0 bg-[#4B4456]/70" />
+
+      <div className="relative p-7 sm:p-8">
+        <div className="max-w-2xl space-y-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/80">
+            Disponibilité et conseil
+          </p>
+          <h4 className="font-baskerville text-2xl sm:text-3xl text-white">
+            Vous ne savez pas quelle formule est la plus adaptée à votre mariage ?
+          </h4>
+          <p className="text-white leading-relaxed">
+            Nous pouvons vous orienter en fonction de votre situation et vérifier la disponibilité de votre date.
+          </p>
+
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <Link
+              href={ctaWaHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-xl bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-sm hover:opacity-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]/50"
+            >
+              Contacter sur WhatsApp
+            </Link>
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center rounded-xl bg-white/10 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/25 backdrop-blur-sm hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+            >
+              Demander un devis
+            </Link>
+          </div>
+
+          <p className="text-xs text-white/70">Réponse en moins de 30 minutes</p>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function ArticleLandingPage({
-  eyebrow,
   title,
   intro,
   image,
+  date = '28 Juin 2026',
+  author = 'Le Oui Parfait',
   children,
 }: {
   eyebrow: string;
   title: string;
   intro: string;
   image: string;
+  date?: string;
+  author?: string;
   children: ReactNode;
 }) {
   return (
     <div className="min-h-screen">
       <Header />
       <main>
-        <HeroPage title={title} subtitle={intro} eyebrow={eyebrow} backgroundImage={image}>
-          <div className="flex flex-col sm:flex-row gap-3">
-            <Link
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-7 py-3 rounded-full bg-[#25D366] text-white font-medium hover:bg-[#1fb85a] transition"
-            >
-              Vérifier ma date de mariage
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center px-7 py-3 rounded-full bg-white/90 text-[#4B4456] font-medium hover:bg-white transition"
-            >
-              Demander un devis
-            </Link>
+        {/* Hero Header - fond violet + métadonnées */}
+        <section className="bg-[#4B4456] pt-32 pb-16">
+          <div className="container mx-auto px-4 sm:px-6">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+              <div className="lg:col-span-2">
+                <h1 className="font-baskerville text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">
+                  {title}
+                </h1>
+              </div>
+              <div className="text-white/80 text-sm space-y-1">
+                <p className="uppercase tracking-wider text-xs">Par</p>
+                <p className="text-white font-medium">{author}</p>
+                <p className="uppercase tracking-wider text-xs pt-2">Le {date}</p>
+                <p className="text-[#88b7b5] pt-2">0 Commentaire</p>
+              </div>
+            </div>
           </div>
-          <p className="mt-4 text-xs text-white/60">
-            Réponse en moins de 30 min sur WhatsApp • Sans engagement
-          </p>
-        </HeroPage>
+        </section>
 
-        <div className="bg-[#f4f1f7] py-14 lg:py-16">
-          <div className="container mx-auto px-4 sm:px-6 max-w-4xl space-y-8">{children}</div>
-        </div>
-
-        <section className="py-16 lg:py-20 bg-white">
-          <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-start">
-              <div className="bg-[#f4f1f7] border border-[#88b7b5]/30 rounded-3xl p-8">
-                <div className="flex items-center gap-1 mb-3">
-                  {[1, 2, 3, 4, 5].map((i) => (
-                    <Star key={i} className="w-5 h-5 text-amber-400 fill-amber-400" />
-                  ))}
+        {/* Contenu principal + sidebar */}
+        <section className="py-12 bg-[#f4f1f7]">
+          <div className="container mx-auto px-4 sm:px-6">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+              <div className="lg:col-span-2">
+                <div className="relative h-[300px] sm:h-[400px] lg:h-[500px] mb-10">
+                  <Image
+                    src={image}
+                    alt={title}
+                    fill
+                    className="object-cover"
+                  />
                 </div>
-                <p className="font-baskerville text-4xl text-[#4B4456] mb-2">
-                  5,0<span className="text-2xl text-[#4B4456]/60">/5</span>
-                </p>
-                <p className="text-[15px] text-[#5A5A5A] leading-relaxed">
-                  Note moyenne de nos mariés — 16 avis sur mariages.net, l’annuaire de référence des professionnels du mariage.
-                </p>
+
+                <div className="mb-10">
+                  <h2 className="font-baskerville text-2xl lg:text-3xl text-[#4A4A4A] mb-6">
+                    Introduction
+                  </h2>
+                  <div className="space-y-4">
+                    {intro
+                      .split('\n')
+                      .map((l) => l.trim())
+                      .filter(Boolean)
+                      .map((line, i) => (
+                        <p key={i} className="text-[#5A5A5A] leading-relaxed text-base lg:text-lg">
+                          {line}
+                        </p>
+                      ))}
+                  </div>
+                </div>
+
+                {children}
+
+                <ArticleCtaCard />
               </div>
 
-              <div>
-                <p className="text-[11px] uppercase tracking-[0.25em] text-[#88b7b5] mb-3">Nos offres</p>
-                <h2 className="font-baskerville text-2xl lg:text-3xl text-[#4B4456] mb-6">
-                  Choisissez votre niveau d’accompagnement
-                </h2>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  {[
-                    { name: 'Offre Signature', detail: 'Organisation clé en main', href: '/tarifs/offre-signature' },
-                    { name: 'Offre Élégance', detail: 'Organisation partielle', href: '/tarifs/offre-elegance' },
-                    { name: 'Offre Harmonie', detail: 'Coordination du jour J', href: '/tarifs/offre-harmonie' },
-                  ].map((offre) => (
-                    <Link
-                      key={offre.href}
-                      href={offre.href}
-                      className="group block bg-white border border-[#e8e0dc] rounded-2xl p-5 hover:border-[#88b7b5] hover:shadow-[0_10px_30px_rgba(25,20,33,0.08)] transition"
-                    >
-                      <h3 className="font-baskerville text-[17px] text-[#4B4456] mb-1 group-hover:text-[#88b7b5] transition">
-                        {offre.name}
-                      </h3>
-                      <p className="text-[13px] text-[#5A5A5A] mb-3">{offre.detail}</p>
-                      <span className="text-[11px] uppercase tracking-[0.15em] text-[#88b7b5] font-medium">
-                        Découvrir →
-                      </span>
-                    </Link>
-                  ))}
+              {/* Sidebar */}
+              <div className="space-y-8">
+                <div className="bg-white p-6 border-t-4 border-[#88b7b5]">
+                  <h3 className="font-baskerville text-xl text-[#4A4A4A] mb-4">
+                    S'abonner
+                  </h3>
+                  <p className="text-sm text-[#5A5A5A] mb-4 leading-relaxed">
+                    Rejoignez notre communauté et recevez chaque semaine nos meilleurs conseils.
+                    <span className="text-[#88b7b5]"> Inscrivez-vous</span> maintenant
+                  </p>
+                  <input
+                    type="email"
+                    placeholder="Entrez votre email"
+                    className="w-full px-4 py-3 border border-gray-200 text-sm mb-3 focus:outline-none focus:border-[#88b7b5]"
+                  />
+                  <Button className="w-full uppercase tracking-[0.15em] text-xs bg-white text-[#4A4A4A] border border-gray-300 hover:bg-[#88b7b5] hover:text-white hover:border-[#88b7b5] py-3 font-medium transition-all">
+                    S'abonner
+                  </Button>
+                </div>
+
+                <div>
+                  <h3 className="font-baskerville text-xl text-[#4A4A4A] mb-6 pb-2 border-b border-gray-200">
+                    Articles Récents
+                  </h3>
+                  <div className="space-y-4">
+                    {recentPosts.map((post, index) => (
+                      <Link
+                        key={index}
+                        href={`/blog/${post.slug}`}
+                        className="flex gap-4 group"
+                      >
+                        <div className="relative w-20 h-20 flex-shrink-0 overflow-hidden">
+                          <Image
+                            src={post.image}
+                            alt={post.title}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        <div className="flex flex-col justify-center">
+                          <h4 className="text-sm text-[#4A4A4A] leading-snug group-hover:text-[#88b7b5] transition-colors font-medium">
+                            {post.title}
+                          </h4>
+                          <p className="text-xs text-[#88b7b5] mt-1 uppercase tracking-wider">
+                            {post.date}
+                          </p>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        <section className="py-14 lg:py-16 bg-[#4B4456]">
-          <div className="container mx-auto px-4 sm:px-6 max-w-3xl text-center">
-            <h2 className="font-baskerville text-3xl lg:text-4xl text-white leading-tight mb-4">
-              Vérifiez la disponibilité de votre date de mariage
-            </h2>
-            <p className="text-white/70 text-[16px] leading-relaxed mb-8 max-w-xl mx-auto">
-              Contactez-nous : réponse rapide aujourd’hui, devis rapide, sans engagement.
+        {/* Articles similaires */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4 sm:px-6">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#5A5A5A] mb-8">
+              ARTICLES SIMILAIRES
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <Link
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-[#25D366] text-white font-medium hover:bg-[#1fb85a] transition"
-              >
-                Disponibilité en 30 min
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-transparent text-white font-medium border border-white/30 hover:bg-white/10 transition"
-              >
-                Demander un devis
-              </Link>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+              {relatedPosts.map((post, index) => (
+                <Link
+                  key={index}
+                  href={`/blog/${post.slug}`}
+                  className="group"
+                >
+                  <div className="relative h-48 overflow-hidden mb-4">
+                    <Image
+                      src={post.image}
+                      alt={post.title}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                  <h3 className="font-baskerville text-lg text-[#4A4A4A] mb-2 group-hover:text-[#88b7b5] transition-colors">
+                    {post.title}
+                  </h3>
+                  <p className="text-sm text-[#88b7b5]">
+                    {post.date}
+                  </p>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
@@ -143,17 +236,15 @@ export function ArticleSection({
   children: ReactNode;
 }) {
   return (
-    <section
-      className={`rounded-3xl border p-6 md:p-8 ${
-        highlight
-          ? 'bg-white border-[#88b7b5]/60 shadow-[0_10px_30px_rgba(136,183,181,0.15)]'
-          : 'bg-white border-[#e8e0dc]'
-      }`}
-    >
-      <h2 className="font-baskerville text-xl md:text-2xl text-[#4B4456] mb-4">{title}</h2>
-      <div className="text-[#5A5A5A] leading-relaxed space-y-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2 [&_h3]:font-baskerville [&_h3]:text-lg [&_h3]:text-[#4B4456] [&_h3]:pt-2">
+    <div className="mb-10">
+      <h3 className="font-baskerville text-xl lg:text-2xl text-[#4A4A4A] mb-4">{title}</h3>
+      <div
+        className={`text-[#5A5A5A] leading-relaxed space-y-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2 [&_h3]:font-baskerville [&_h3]:text-lg [&_h3]:text-[#4B4456] [&_h3]:pt-2 [&_h4]:font-semibold [&_h4]:text-[#4A4A4A] [&_h4]:text-base [&_h4]:lg:text-lg [&_h4]:pt-2 [&_strong]:text-[#4B4456] [&_a]:text-[#88b7b5] [&_a]:underline [&_a]:underline-offset-4 ${
+          highlight ? 'rounded-xl border border-[#88b7b5]/40 bg-white p-5' : ''
+        }`}
+      >
         {children}
       </div>
-    </section>
+    </div>
   );
 }

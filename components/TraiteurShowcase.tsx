@@ -252,7 +252,7 @@ export function TraiteurShowcase() {
               Le Oui Parfait vous présente <em>le Traiteur Parfait</em>
             </h2>
             <p className="text-[15.5px] text-[#5A5A5A] leading-[1.7]">
-              En plus de son service d&apos;organisation et de coordination de mariage, Le Oui Parfait possède sa propre brigade de cheffes, en interne. Un seul interlocuteur pilote tous vos services : création des menus, cuisine de saison, service en salle et orchestration du jour J. Zéro sous-traitance, une seule signature.
+              En plus de son service d&apos;organisation et de coordination de mariage, Le Oui Parfait possède son propre service traiteur, en interne. Une seule interlocutrice met tout à votre disposition pour l&apos;organisation générale de votre mariage : planification, création des menus, cuisine de saison, service en salle et orchestration du jour J. Zéro sous-traitance, une seule signature.
             </p>
           </div>
           <div className="lg:px-8 lg:border-l lg:border-[#d9d2e3] flex flex-col items-center text-center gap-[18px]">
@@ -318,8 +318,8 @@ export function TraiteurShowcase() {
               ),
             },
           ].map(m => (
-            <article key={m.name} className="bg-white p-7 flex flex-col sm:flex-row gap-[30px]">
-              <div className="relative w-full sm:w-[38%] sm:min-h-[250px] h-[340px] sm:h-auto shrink-0" style={{ boxShadow: '10px 10px 0 #88b7b5' }}>
+            <article key={m.name} className="bg-white p-7 flex flex-col sm:flex-row gap-[30px] h-full">
+              <div className="relative w-full sm:w-[38%] h-[340px] sm:h-[320px] shrink-0" style={{ boxShadow: '10px 10px 0 #88b7b5' }}>
                 <Image src={m.image} alt={m.alt} fill sizes="(max-width:640px) 100vw, 270px" className="object-cover object-top" />
                 {m.name === 'Béatrice' && (
                   <span className="absolute -top-5 -right-5 z-10 grid place-items-center h-[84px] w-[84px] rotate-[8deg]">

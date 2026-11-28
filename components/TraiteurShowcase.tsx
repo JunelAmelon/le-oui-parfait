@@ -94,15 +94,13 @@ const DISHES: Dish[] = [
 
 const img = (id: string) => `/traiteur/${id}.webp`;
 
-const U = (id: string) => `https://images.unsplash.com/${id}?w=800&q=80&auto=format&fit=crop`;
-
 const SERVICES = [
-  { title: "Le vin d'honneur", sub: 'Verrines, amuse-bouches et pièces salées pour lancer la fête', image: U('photo-1547573854-74d2a71d0826'), href: '#carte' },
-  { title: 'Le dîner assis', sub: 'Entrée, plat et dessert dressés à la minute, servis encore chauds', image: U('photo-1414235077428-338989a2e8c0'), href: '#carte' },
-  { title: 'Les desserts', sub: 'Pièce montée, café gourmand et mignardises en finale mémorable', image: U('photo-1551024506-0bccd828d307'), href: '#carte' },
-  { title: 'Le menu signature', sub: "Un menu imaginé avec vous, validé lors d'une dégustation privée", image: U('photo-1467003909585-2f8a72700288'), href: '#carte', isNew: true },
-  { title: 'Le service en salle', sub: 'La même équipe cuisine et sert vos invités, du cocktail au digestif', image: U('photo-1511795409834-ef04bbd61622'), href: '#brigade' },
-  { title: 'La formule clé en main', sub: 'Organisation du mariage et traiteur orchestrés par une seule équipe', image: U('photo-1519225421980-715cb0215aed'), href: '#devis' },
+  { title: "Le vin d'honneur", sub: 'Verrines, amuse-bouches et pièces salées pour lancer la fête', image: '/traiteur/vin-honneur.jpg', href: '#carte' },
+  { title: 'Le dîner assis', sub: 'Entrée, plat et dessert dressés à la minute, servis encore chauds', image: '/traiteur/filet-veau.webp', href: '#carte' },
+  { title: 'Les desserts', sub: 'Pièce montée, café gourmand et mignardises en finale mémorable', image: '/traiteur/desserts.jpg', href: '#carte' },
+  { title: 'Le menu signature', sub: "Un menu imaginé avec vous, validé lors d'une dégustation privée", image: '/traiteur/nos-menus/millefeuille-foie-gras.jpeg', href: '#carte', isNew: true },
+  { title: 'Le service en salle', sub: 'La même équipe cuisine et sert vos invités, du cocktail au digestif', image: '/traiteur/service-salle.jpg', href: '#brigade' },
+  { title: 'La formule clé en main', sub: 'Organisation du mariage et traiteur orchestrés par une seule équipe', image: '/traiteur/arche.webp', href: '#devis' },
 ];
 
 const FAQ_ITEMS = [
@@ -254,7 +252,7 @@ export function TraiteurShowcase() {
               Le Oui Parfait vous présente <em>le Traiteur Parfait</em>
             </h2>
             <p className="text-[15.5px] text-[#5A5A5A] leading-[1.7]">
-              En plus de son service d&apos;organisation et de coordination de mariage, Le Oui Parfait possède sa propre équipe de cuisine, en interne. Menus créés avec vous, cuisine de saison et service en salle assuré par les mêmes personnes qui orchestrent votre jour J : zéro sous-traitance.
+              En plus de son service d&apos;organisation et de coordination de mariage, Le Oui Parfait possède sa propre brigade de cheffes, en interne. Un seul interlocuteur pilote tous vos services : création des menus, cuisine de saison, service en salle et orchestration du jour J. Zéro sous-traitance, une seule signature.
             </p>
           </div>
           <div className="lg:px-8 lg:border-l lg:border-[#d9d2e3] flex flex-col items-center text-center gap-[18px]">
@@ -269,7 +267,7 @@ export function TraiteurShowcase() {
           </div>
           <div className="lg:px-8 lg:border-l lg:border-[#d9d2e3]">
             <h3 className="font-baskerville font-semibold text-[23px] leading-[1.2] mb-2.5">
-              L&apos;une des seules wedding planners avec sa propre cuisine
+              L&apos;une des seules wedding planners avec sa propre équipe de cheffes
             </h3>
             <p className="text-[15px] text-[#5A5A5A] leading-[1.7]">
               Notre laboratoire de <strong className="text-[#4B4456] font-bold">Linas, en Essonne (91)</strong>, est le cœur battant du Traiteur Parfait : vos menus y sont créés avec vous, testés en dégustation privée, puis servis dans toute l&apos;<strong className="text-[#4B4456] font-bold">Île-de-France</strong> : Paris, Évry-Courcouronnes, Ris-Orangis et au-delà. Zéro sous-traitance, une seule signature.
@@ -310,7 +308,7 @@ export function TraiteurShowcase() {
             {
               name: 'Hata',
               role: 'Cheffe de cuisine, spécialiste des cuisines d\u2019Afrique & du monde',
-              badge: 'Signature afro-cr\u00e9ole d\u2019exception',
+              badge: 'Signature afro & cuisines du monde',
               image: '/traiteur/portrait-hata.jpg',
               alt: 'Hata, cheffe sp\u00e9cialiste des cuisines d\u2019Afrique et du monde',
               bio: (
@@ -380,8 +378,8 @@ export function TraiteurShowcase() {
           .prest-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
           .prest-item:hover img,.prest-item:focus-visible img{transform:scale(1.08)}
           .prest-item b{position:absolute;inset:auto 0 0 0;padding:34px 14px 10px;background:linear-gradient(transparent,rgba(75,68,86,.8));font-weight:600;font-size:19px;line-height:1.2}
-          .prest-item small{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:14px;background:rgba(244,241,247,.94);color:#4B4456;font-size:13px;line-height:1.5;opacity:0;transition:opacity .3s}
-          .prest-item:hover small,.prest-item:focus-visible small{opacity:1}
+          .prest-item small{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:14px;background:linear-gradient(180deg,rgba(136,183,181,.97),rgba(111,163,161,.96));color:#fff;font-size:13px;line-height:1.55;transform:translateY(-101%);transition:transform .55s cubic-bezier(.3,.7,.3,1)}
+          .prest-item:hover small,.prest-item:focus-visible small{transform:translateY(0)}
           .prest-item:focus-visible{outline:3px solid #9fd3cf;outline-offset:-3px}
           .prest-new{position:absolute;top:10px;left:10px;z-index:1;background:#b99fe3;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:6px 9px}
           #services:hover .prest-track,#services:focus-within .prest-track{animation-play-state:paused}

@@ -115,6 +115,7 @@ const CONTACT = { phone: '+33687217118', phoneDisplay: '06 87 21 71 18', email: 
 
 const WA_TRAITEUR_HREF = `https://wa.me/33687217118?text=${encodeURIComponent('Bonjour Le Oui Parfait\u00a0! Je viens de visiter votre page traiteur et souhaite en savoir plus sur Le Traiteur Parfait pour mon mariage.')}`;
 const WA_CONTACT_HREF = `https://wa.me/33687217118?text=${encodeURIComponent('Bonjour Le Oui Parfait\u00a0! Je souhaite en savoir plus sur votre service traiteur pour mon mariage.')}`;
+const WA_DEVIS_HREF = `https://wa.me/33687217118?text=${encodeURIComponent('Bonjour Le Oui Parfait\u00a0! Je souhaite un devis traiteur pour mon mariage.\u00a0:)')}`;
 
 const GEO_ZONES = ['Essonne (91)', 'Linas', 'Ris-Orangis', 'Évry-Courcouronnes', 'Paris', 'Île-de-France'];
 
@@ -277,7 +278,7 @@ export function TraiteurShowcase() {
                 <li key={z} className="bg-white border border-[#88b7b5] px-[11px] py-[2px] text-[13px]">{z}</li>
               ))}
             </ul>
-            <a href="#devis"
+            <a href={WA_DEVIS_HREF} target="_blank" rel="noopener noreferrer"
               className="inline-block bg-[#4B4456] text-white text-[12px] font-bold tracking-[0.18em] uppercase px-7 py-3.5 transition-colors duration-200 hover:bg-[#88b7b5]">
               Demander mon devis
             </a>
